@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Powerhouse</title>
-    <meta name="powerhouse-site-version" content="2.21.36">
+    <meta name="powerhouse-site-version" content="2.21.38">
     <link rel="icon" id="faviconEl" type="image/png" sizes="any" href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009">
     <link rel="shortcut icon" type="image/png" href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009">
     <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009">
@@ -51,7 +51,7 @@
 
         button, input, textarea, select { font-family: inherit; }
 
-        /* --- AUTH PAGE — website v2.21.36 --- */
+        /* --- AUTH PAGE — website v2.21.38 --- */
         #landing-page { position:fixed; inset:0; z-index:5000; display:none; align-items:center; justify-content:center; overflow:auto; padding:32px 22px; color:#eee; background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.6)),url('https://files.enderman.ch/wallpapers/Moonlight.png') center center / cover no-repeat fixed #090b12; }
         #landing-page::before { content:''; position:fixed; inset:0; pointer-events:none; background:rgba(0,0,0,.10); }
         #landing-page::after { content:none; }
@@ -111,7 +111,7 @@
 
         /* --- DASHBOARD UI --- */
 
-        /* v2.21.36 — optional compact sidebar, based on the narrow navigation reference. */
+        /* v2.21.38 — optional compact sidebar, based on the narrow navigation reference. */
         body[data-compact-sidebar="true"] { --sidebar-width: 184px; }
         body[data-compact-sidebar="true"] #sidebar { padding: 15px 10px 12px; }
         body[data-compact-sidebar="true"] #sidebar .logo-area { margin-bottom: 10px; padding: 0 2px; }
@@ -172,7 +172,7 @@
         #sidebar .c823-footer-icon { width: 32px; height: 32px; display: block; object-fit: contain; border: none; outline: none; background: transparent; }
 
 
-        /* v2.21.36 — paired footer shortcuts, usable in normal and compact sidebars. */
+        /* v2.21.38 — paired footer shortcuts, usable in normal and compact sidebars. */
         #sidebar .sidebar-external-links { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
         #sidebar .classroom-footer-link { color:#c9c9c9; text-decoration:none; }
         #sidebar .classroom-footer-link:hover { color:#00b9ff; }
@@ -184,7 +184,7 @@
         .nav-item:hover { background: var(--accent-light); color: var(--text); }
         .nav-item.active { background: var(--accent); color: white; }
         .nav-item svg { width: 20px; height: 20px; flex: 0 0 20px; display: block; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none; }
-        /* v2.21.36: solid filled sidebar navigation icons */
+        /* v2.21.38: solid filled sidebar navigation icons */
         #sidebar .nav-item svg.sidebar-solid-icon { fill: currentColor; stroke: none; stroke-width: 0; }
         .badge { position: absolute; right: 12px; background: var(--accent2); padding: 2px 8px; border-radius: 20px; font-size: 10px; color: white; font-weight: 800; }
 
@@ -265,7 +265,7 @@
         .profile-action:hover { transform:translateY(-2px); border-color:var(--accent); }
         .profile-divider { height:1px;background:var(--border);margin:28px 0; }
 
-        /* v2.21.36 — public profile Favorites */
+        /* v2.21.38 — public profile Favorites */
         .profile-favorites-card { margin-top:20px; padding:22px; border:1px solid var(--border); background:var(--surface); border-radius:16px; }
         .profile-favorites-heading { display:flex; justify-content:space-between; gap:12px; align-items:baseline; margin-bottom:17px; }
         .profile-favorites-heading h2 { margin:0; font-size:18px; }
@@ -312,7 +312,7 @@
         #picture-save-feedback { min-height:22px; font-size:13px; color:var(--text-muted); margin-top:10px; }
 
 
-        /* v2.21.36 — compressed file upload (KV-backed; tiny images kept separate from account data). */
+        /* v2.21.38 — compressed file upload (KV-backed; tiny images kept separate from account data). */
         .custom-pfp-drop{display:grid;place-items:center;gap:7px;padding:22px 16px;margin:12px 0;border:2px dashed var(--line-strong);border-radius:12px;background:var(--panel);color:var(--text);text-align:center;cursor:pointer;transition:border-color .18s,background .18s}
         .custom-pfp-drop:hover,.custom-pfp-drop.dragging,.custom-pfp-drop:focus-visible{border-color:var(--accent);background:var(--panel-2);outline:none}
         .custom-pfp-drop svg{width:26px;height:26px;stroke:currentColor}
@@ -322,7 +322,7 @@
         .custom-pfp-size{color:var(--text-muted);font-size:12px}
         .custom-pfp-divider{display:flex;align-items:center;gap:12px;margin:12px 0;color:var(--text-muted);font-size:12px}
         .custom-pfp-divider:before,.custom-pfp-divider:after{content:'';height:1px;background:var(--line);flex:1}
-        /* v2.21.36 — Profile picture groups: custom first, built-in avatars collapsed. */
+        /* v2.21.38 — Profile picture groups: custom first, built-in avatars collapsed. */
         .picture-builtins-dropdown { margin-top:18px; border:1px solid var(--border); border-radius:12px; overflow:hidden; background:var(--surface, var(--bg-side)); }
         .picture-builtins-toggle { display:flex; align-items:center; gap:12px; flex-wrap:wrap; cursor:pointer; list-style:none; padding:15px 17px; color:var(--text); transition:background .18s; }
         .picture-builtins-toggle::-webkit-details-marker { display:none; }
@@ -412,7 +412,7 @@
         .social-card img { width:54px; height:54px; object-fit:cover; flex-shrink:0; background:var(--surface); }
         .social-card-name { font-size:13px; font-weight:700; margin:0 8px 0 12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
 
-        /* v2.21.36: banned/deleted accounts retain removable friend entries, never a profile link. */
+        /* v2.21.38: banned/deleted accounts retain removable friend entries, never a profile link. */
         .social-deleted-profile {display:flex;align-items:center;flex:1;min-width:0;pointer-events:none;color:var(--text-muted);}
         .social-deleted-profile img {filter:grayscale(1);opacity:.55;}
         .social-deleted-text {display:flex;flex-direction:column;gap:2px;min-width:0;margin-left:12px;}
@@ -828,7 +828,7 @@
         .account-userid-row button:disabled { opacity:.45; cursor:default; }
         .account-userid-hint, #account-userid-feedback { color:#aaa; font-size:12px; margin:7px 0 0; }
 
-/* v2.21.36 — Messaging */
+/* v2.21.38 — Messaging */
 #messages-view [hidden], #side-messages .message-nav-count[hidden], #profile-message-action[hidden] { display:none !important; }
 #side-messages { position:relative; }
 .message-nav-count { margin-left:auto; min-width:19px; padding:2px 6px; border-radius:30px; background:#393939; color:#fff; font-size:11px; font-weight:700; text-align:center; }
@@ -873,7 +873,7 @@
 .messages-back { border:0; background:#343434; color:white; border-radius:7px; padding:6px 10px; cursor:pointer; }
 
 
-/* v2.21.36 — Friends / Requests */
+/* v2.21.38 — Friends / Requests */
 .requests-count {display:inline-flex;min-width:19px;height:19px;padding:0 5px;align-items:center;justify-content:center;border-radius:9px;background:#383838;color:#fff;font-size:11px;margin-left:5px;}
 .requests-count[hidden] {display:none!important;}
 .social-request-card {height:auto;min-height:78px;padding-right:12px;gap:12px;}
@@ -892,7 +892,7 @@
 #friends-view:has(.social-request-card) .social-grid {grid-template-columns:repeat(auto-fill,minmax(min(100%,470px),470px));}
 @media(max-width:540px){.social-request-card{flex-wrap:wrap;padding:8px;}.social-request-actions{width:100%;justify-content:flex-end}.social-request-card .social-profile-link{width:100%;}}
 
-/* v2.21.36 — Not found page */
+/* v2.21.38 — Not found page */
 #not-found-view .error-layout { min-height:calc(100vh - 190px); display:flex; align-items:center; justify-content:center; text-align:center; padding:64px 16px; }
 #not-found-view .error-content {max-width:520px; width:100%; }
 #not-found-view .error-kicker {color:#9b9b9b; font-weight:700; letter-spacing:.18em; font-size:12px; text-transform:uppercase; margin-bottom:16px;}
@@ -904,7 +904,7 @@
 #not-found-view .error-home-link:focus-visible {outline:2px solid white;outline-offset:3px;}
 
 
-/* v2.21.36 — Game details: image-safe, responsive editorial layout. */
+/* v2.21.38 — Game details: image-safe, responsive editorial layout. */
 #game-view { width:100%; }
 #game-view .game-detail { width:min(1120px,100%); margin:0 auto; min-width:0; }
 #game-view .game-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:4px 0 21px; color:#999; font-size:13px; }
@@ -961,7 +961,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 @media(prefers-reduced-motion:reduce){#game-detail-content .game-play-button{transition:none;}}
 
 
-        /* Home section layout editor - v2.21.36 */
+        /* Home section layout editor - v2.21.38 */
         .layout-editor{margin-top:30px;padding-top:24px;border-top:1px solid var(--border,#333)}
         .layout-editor-header h3{margin:0 0 7px;font-size:18px}
         .layout-editor-header p{margin:0 0 17px;color:var(--text-muted,#aaa);font-size:13px;line-height:1.5}
@@ -979,7 +979,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
         @media(max-width:560px){.layout-editor-row{padding:10px;gap:8px}.layout-editor-move button{padding:5px 8px}}
 
 
-/* v2.21.36 — Game dates and dual launch choices */
+/* v2.21.38 — Game dates and dual launch choices */
 .game-date-setting{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0 3px;border-top:1px solid #333;margin-top:24px}
 .game-date-setting strong{font-size:15px;color:#f4f4f4}
 .game-date-setting p{margin:6px 0 0;font-size:12px;line-height:1.55;color:#aaa;max-width:480px}
@@ -990,7 +990,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 @media(max-width:390px){#game-detail-content .game-launch-actions{grid-template-columns:1fr}}
 
 
-/* v2.21.36 — international game date controls */
+/* v2.21.38 — international game date controls */
 .game-date-format-setting{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0 20px;border-bottom:1px solid #333}
 .game-date-format-setting label{display:flex;flex-direction:column;gap:6px;min-width:0}
 .game-date-format-setting strong{color:#f4f4f4;font-size:15px}
@@ -998,10 +998,10 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 .game-date-format-setting select{width:min(310px,100%);min-width:190px;margin:0;cursor:pointer;background:#222;color:#f4f4f4;border:1px solid #474747}
 @media(max-width:640px){.game-date-format-setting{align-items:stretch;flex-direction:column;gap:12px}.game-date-format-setting select{width:100%}}
 
-/* Powerhouse v2.21.36 — Blog */
+/* Powerhouse v2.21.38 — Blog */
 .blog-shell{max-width:1050px;margin:auto}.blog-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}.blog-heading h1{font-size:clamp(1.7rem,3vw,2.2rem);margin:0}.blog-heading p{color:#999;margin:6px 0 0}.blog-toolbar{display:flex;gap:10px;flex-wrap:wrap}.blog-action{background:#292929;color:#fff;border:1px solid #444;border-radius:9px;padding:10px 15px;cursor:pointer;font:inherit}.blog-action:hover{background:#383838}.blog-action.primary{background:#ededed;color:#161616;border-color:#ededed;font-weight:700}.blog-action.primary:hover{background:#cfcfcf}.blog-action.danger{color:#ffb9b9;border-color:#724444}.blog-card-list{display:grid;gap:13px}.blog-feed-card{display:block;text-align:left;width:100%;border:1px solid #363636;background:#202020;color:inherit;border-radius:14px;padding:22px;cursor:pointer;transition:border-color .15s,transform .15s}.blog-feed-card:hover{border-color:#888;transform:translateY(-2px)}.blog-feed-card h2{font-size:1.25rem;margin:8px 0}.blog-feed-card p{color:#adadad;margin:6px 0 0;line-height:1.55;overflow-wrap:anywhere}.blog-meta{color:#949494;font-size:.8rem}.blog-tag{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#dedede;background:#363636;border:1px solid #4a4a4a;border-radius:5px;padding:4px 7px;display:inline-block}.blog-panel-box{background:#1f1f1f;border:1px solid #353535;padding:clamp(18px,3vw,32px);border-radius:15px}.blog-article-title{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:15px 0}.blog-article-body{line-height:1.8;overflow-wrap:anywhere;font-size:1rem;white-space:normal}.blog-article-body p{margin:0 0 1em}.blog-article-body h1,.blog-article-body h2,.blog-article-body h3{margin:1.5em 0 .5em}.blog-article-body a{color:#ddd;text-decoration:underline}.blog-article-body img{max-width:100%;height:auto}.blog-article-body pre{white-space:pre-wrap;background:#111;padding:12px;border-radius:8px}.blog-article-body blockquote{border-left:3px solid #888;margin:12px 0;padding-left:16px;color:#bbb}.blog-form{display:grid;gap:16px}.blog-form label{display:grid;gap:7px;font-size:.9rem;font-weight:600}.blog-form input,.blog-form textarea,.blog-form select{background:#111;color:#fff;border:1px solid #454545;border-radius:8px;padding:12px;font:inherit;width:100%;box-sizing:border-box}.blog-form textarea{min-height:220px;resize:vertical}.blog-form :is(input,textarea,select):focus{outline:2px solid #aaa;outline-offset:1px}.blog-manage-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid #383838}.blog-manage-row>div:first-child{min-width:0;overflow-wrap:anywhere}.blog-empty{padding:50px 20px;text-align:center;color:#999;border:1px dashed #444;border-radius:12px}.blog-feedback{font-size:.9rem;color:#ccc;min-height:1.2em}.blog-feedback.error{color:#ff9e9e}.blog-hidden{display:none!important}@media(max-width:660px){.blog-manage-row{align-items:flex-start;flex-direction:column}.blog-feed-card{padding:17px}}
 
-/* Guest trial | v2.21.36 */
+/* Guest trial | v2.21.38 */
         .guest-expired-choice { margin-top:18px; padding:18px; background:#242424; border:1px solid #555; border-radius:10px; }
         .guest-expired-choice[hidden] { display:none!important; }
         .guest-expired-choice h3 { margin:0 0 6px; color:#fff; font-size:16px; }
@@ -1018,7 +1018,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 .guest-settings-info p{color:#aaa;line-height:1.6}.guest-settings-info button{max-width:275px;margin-top:22px}
 .guest-trial-nav{margin-top:12px;font-size:11px;color:#a7a7a7;line-height:1.6;max-width:220px}
 
-/* v2.21.36 — always-visible category navigation, aligned with category heading. */
+/* v2.21.38 — always-visible category navigation, aligned with category heading. */
 #all-games-categories .category-block{position:relative;min-width:0}
 #all-games-categories .category-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;min-height:42px;padding-right:0;margin-bottom:12px}
 #all-games-categories .category-heading-actions{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center;justify-content:flex-end;gap:9px;flex:0 0 auto;margin-left:auto;position:relative;z-index:5}
@@ -1030,7 +1030,7 @@ body[data-theme="light"] #all-games-categories .category-carousel-control{backgr
 body[data-theme="light"] #all-games-categories .category-carousel-control:hover:not(:disabled){background:#e7eef4!important}
 @media(max-width:600px){#all-games-categories .category-carousel-control{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important}#all-games-categories .category-heading-actions{gap:5px}}
 
-/* v2.21.36 — category library and personalized recommendations */
+/* v2.21.38 — category library and personalized recommendations */
 .browse-all-games{margin-left:auto;color:#eee;text-decoration:none;font-size:13px;font-weight:650;background:#303030;border:1px solid #444;border-radius:8px;padding:9px 13px;white-space:nowrap;transition:background .16s}
 .browse-all-games:hover{background:#414141;color:#fff}
 .recommendation-description{color:#999;font-size:13px;margin:0 0 17px}
@@ -1067,7 +1067,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 #all-games-view .category-carousel-track .game-card{display:block;width:100%;min-width:0}
 #all-games-view .category-carousel-track .game-thumb{display:block;width:100%;height:auto;max-width:100%;box-sizing:border-box}
 #all-games-view .category-carousel-track .game-title-row{min-width:0;overflow-wrap:break-word}
-/* v2.21.36: visible, accessible carousel arrows in the category header */
+/* v2.21.38: visible, accessible carousel arrows in the category header */
 #all-games-view .category-heading-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
 #all-games-view .category-carousel-control{
     position:static;transform:none;flex:0 0 38px;
@@ -1090,7 +1090,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
     #all-games-view .category-heading-actions{gap:6px}
 }
 
-/* v2.21.36 - game collection pages and landing preference */
+/* v2.21.38 - game collection pages and landing preference */
 .shelf-heading-link{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .shelf-heading-link:hover,.shelf-heading-link:focus-visible{color:var(--text-muted,#bbbbbb)}
 .shelf-heading-link span{font-size:14px;opacity:.6}
@@ -1104,7 +1104,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 .landing-destination-setting .landing-setting-note{font-size:12px;max-width:530px;color:#999}
 .landing-destination-setting .switch{flex-shrink:0}
 
-        /* v2.21.36 — per-user Home presentation and card proportions. */
+        /* v2.21.38 — per-user Home presentation and card proportions. */
         body[data-hide-home-profile="true"] #home-view > .hero { display:none !important; }
         body[data-game-card-size="square"] .game-thumb,
         body[data-game-card-size="square"] .search-game-item > img { aspect-ratio:1 / 1; }
@@ -1121,7 +1121,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
         .home-presentation-row .settings-input { width:min(230px,45%);margin:0;flex-shrink:0; }
         @media(max-width:520px){.home-presentation-row{align-items:flex-start;flex-direction:column;gap:12px}.home-presentation-row .settings-input{width:100%}}
 
-/* v2.21.36 — Mulish typography and text-only sidebar navigation accents. */
+/* v2.21.38 — Mulish typography and text-only sidebar navigation accents. */
 #sidebar .nav-item,
 #sidebar .nav-item.active,
 #sidebar .nav-item:hover,
@@ -1139,7 +1139,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 #sidebar .nav-item:focus-visible { outline:2px solid currentColor;outline-offset:1px; }
 
 
-/* Powerhouse v2.21.36 — comprehensive light theme restoration.
+/* Powerhouse v2.21.38 — comprehensive light theme restoration.
    Overrides legacy dark-only styles without changing the dark palette. */
 body[data-theme="light"] #sidebar,
 body[data-theme="light"] #user-dropdown {background:#fff;color:var(--text);}
@@ -1243,7 +1243,7 @@ body[data-theme="light"] .game-info-pill.new-game-pill {background:#263746!impor
 body[data-theme="light"] :is(.auth-guest-button,.guest-expired-choice,.guest-settings-info button) {color:var(--text);}
 
 
-/* v2.21.36 — light-mode foreground contrast, respecting dark action buttons. */
+/* v2.21.38 — light-mode foreground contrast, respecting dark action buttons. */
 body[data-theme="light"] { --light-text:#1c2631; --light-muted:#576574; --light-stroke:#cad3dd; }
 /* Global readable text where older sections hard-coded a dark-theme color. */
 body[data-theme="light"] :is(.view-section,.view-section h1,.view-section h2,.view-section h3,
@@ -1305,7 +1305,7 @@ body[data-theme="light"] .blog-feedback,
 body[data-theme="light"] .blog-article-body blockquote {color:#526476;}
 
 
-/* v2.21.36 — reliable All Games arrows, outside of heading layout. */
+/* v2.21.38 — reliable All Games arrows, outside of heading layout. */
 #all-games-view #all-games-categories .category-block {position:relative!important;isolation:isolate;min-width:0;padding-top:2px;}
 #all-games-view #all-games-categories .category-heading {padding-right:160px!important;min-height:44px;box-sizing:border-box;}
 #all-games-view #all-games-categories .category-heading h2 {overflow-wrap:anywhere;}
@@ -1337,7 +1337,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
 }
 
 
-/* v2.21.36 — keep category arrows directly beside each category title. */
+/* v2.21.38 — keep category arrows directly beside each category title. */
 #all-games-view #all-games-categories .category-heading {
     display:flex!important;
     align-items:center!important;
@@ -1375,7 +1375,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
     #all-games-view #all-games-categories .category-heading-count {display:none!important;}
 }
 
-/* v2.21.36 — paginate the All Games category cards in full, clickable chunks. */
+/* v2.21.38 — paginate the All Games category cards in full, clickable chunks. */
 #all-games-view, #all-games-categories, #all-games-categories .category-block,
 #all-games-categories .category-carousel {min-width:0;max-width:100%;box-sizing:border-box;}
 #all-games-categories .category-carousel-track {
@@ -1384,7 +1384,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
 }
 #all-games-categories .category-carousel-track > .game-card-wrap[hidden] {display:none!important;}
 
-/* v2.21.36 — All Games: multi-row responsive grids and category / unblocked filters. */
+/* v2.21.38 — All Games: multi-row responsive grids and category / unblocked filters. */
 #all-games-view .all-games-filter-bar {
     display:flex;flex-wrap:wrap;align-items:end;gap:12px 16px;
     margin:0 0 30px;padding:17px 18px;background:var(--panel, #252525);
@@ -1450,7 +1450,7 @@ body[data-theme="light"] #all-games-view .all-games-filter-result{color:#576574}
 body[data-theme="light"] #search-suggest{box-shadow:0 18px 40px rgba(20,30,45,.16)}
 
 
-/* v2.21.36 — Home new-games carousel navigation */
+/* v2.21.38 — Home new-games carousel navigation */
 .home-featured:has(.featured-carousel-controls){padding-bottom:70px}
 .featured-carousel-controls{position:absolute;bottom:16px;right:24px;left:24px;z-index:2;display:flex;align-items:center;justify-content:flex-end;gap:11px;color:#fff}
 .featured-carousel-arrow{width:36px;height:36px;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.26);border-radius:10px;background:rgba(255,255,255,.12);color:#fff;font-size:29px;line-height:1;cursor:pointer}
@@ -2014,7 +2014,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
 #profile-view .profile-render{width:100%;height:100%;object-fit:cover;display:block}
 #profile-view .profile-head-details{min-width:0;padding-bottom:4px}
 #profile-view .profile-username{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 8px!important;font-size:clamp(24px,2.6vw,32px)!important;font-weight:700!important;letter-spacing:-.025em;line-height:1.15;color:var(--text)!important;overflow-wrap:anywhere}
-/* v2.21.36 — old usernames tooltip in the profile header */
+/* v2.21.38 — old usernames tooltip in the profile header */
 #profile-view .profile-name-history{position:relative;display:inline-flex;align-items:center;flex:0 0 auto;font-size:14px;font-weight:400;line-height:1;overflow:visible}
 #profile-view .profile-name-history-trigger{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:5px;border:1px solid var(--line);border-radius:50%;background:var(--panel-2);color:var(--text-muted);cursor:help;transition:color .15s,border-color .15s,background .15s}
 #profile-view .profile-name-history-trigger:hover,#profile-view .profile-name-history-trigger:focus-visible{color:var(--text);border-color:var(--accent);background:var(--panel);outline-offset:2px}
@@ -2077,7 +2077,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
     #home-view .hero-avatar-container{width:40px!important;height:40px!important}
 }
 
-/* v2.21.36 — admin account merger */
+/* v2.21.38 — admin account merger */
 #adminPaneMerge .merge-note{color:var(--text-muted);line-height:1.55;max-width:780px;margin:0 0 20px}
 #adminPaneMerge .merge-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 #adminPaneMerge .merge-field{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:var(--text)}
@@ -2094,7 +2094,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
 </style>
 
 <style id="ph-moderation-styles">
-/* v2.21.36 — moderation dialog uses Powerhouse design tokens, in both themes. */
+/* v2.21.38 — moderation dialog uses Powerhouse design tokens, in both themes. */
 #ph-moderation-overlay{position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);overflow-y:auto}
 #ph-moderation-overlay[hidden],#ph-moderation-dialog [hidden]{display:none!important}
 body.ph-moderation-locked{overflow:hidden!important}
@@ -2126,12 +2126,41 @@ body.ph-moderation-locked{overflow:hidden!important}
 @media(max-width:520px){#ph-moderation-overlay{padding:14px}#ph-moderation-top{padding:18px 18px 14px}#ph-moderation-content{padding:0 18px 17px}#ph-moderation-actions{padding:14px 18px 18px;flex-wrap:wrap}#ph-moderation-actions button{flex:1}}
 @media(prefers-reduced-motion:reduce){#ph-moderation-dialog{animation:none}#ph-moderation-actions button{transition:none}}
 </style>
+
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script>
+    /* Powerhouse Lucide icons: render both initial UI and dynamically added views. */
+    (function(){
+      let queued=false;
+      function renderIcons(){
+        queued=false;
+        if(!window.lucide || typeof window.lucide.createIcons !== 'function')return;
+        if(!document.querySelector('[data-lucide]'))return;
+        window.lucide.createIcons({attrs:{'stroke-width':2}});
+      }
+      function schedule(){if(!queued){queued=true;requestAnimationFrame(renderIcons);}}
+      function start(){
+        schedule();
+        const observer=new MutationObserver(records=>{
+          for(const record of records){
+            for(const node of record.addedNodes){
+              if(node.nodeType===1&&(node.hasAttribute('data-lucide')||node.querySelector('[data-lucide]'))){schedule();return;}
+            }
+          }
+        });
+        observer.observe(document.documentElement,{childList:true,subtree:true});
+      }
+      if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+      window.addEventListener('load',schedule,{once:true});
+      window.powerhouseRefreshIcons=schedule;
+    })();
+    </script>
 </head>
 <body>
 <div class="admin-confirm-backdrop" id="adminConfirmBackdrop">
     <div class="admin-confirm-modal">
         <div class="admin-confirm-title">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px;color:#c42b1c;flex-shrink:0"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <i data-lucide="circle-alert" aria-hidden="true" style="width:18px;height:18px;color:#c42b1c;flex-shrink:0"></i>
             Delete Account
         </div>
         <div class="admin-confirm-body">
@@ -2279,7 +2308,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         catch(e){input.select();document.getElementById('support-feedback').textContent='Select and copy the link above.';}
     }
 
-    // ── Account merger v2.21.36 ────────────────────────────────────────────────
+    // ── Account merger v2.21.38 ────────────────────────────────────────────────
     let _adminMergePreview=null;
     function adminMergeReset(){
         _adminMergePreview=null;
@@ -3002,7 +3031,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         form.style.cssText = 'background:color-mix(in srgb,var(--surface2) 60%,transparent);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px;margin-top:8px';
         form.innerHTML = `
             <div style="font-size:.75rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:5px">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:13px;height:13px;color:#e8a000"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <i data-lucide="triangle-alert" aria-hidden="true" style="width:13px;height:13px;color:#e8a000"></i>
                 Issue Warning to <strong>${staffEsc(username)}</strong>
             </div>
             <div style="font-size:.7rem;color:var(--muted);margin-bottom:6px">This warning will be logged and shown to the user. 3 warnings = automatic ban.</div>
@@ -3064,7 +3093,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         form.style.cssText = 'background:color-mix(in srgb,rgba(196,43,28,0.06) 80%,transparent);border:1px solid rgba(196,43,28,.3);border-radius:var(--radius-sm);padding:12px;margin-top:8px';
         form.innerHTML = `
             <div style="font-size:.75rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:5px;color:#c42b1c">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:13px;height:13px"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+                <i data-lucide="ban" aria-hidden="true" style="width:13px;height:13px"></i>
                 Ban <strong>${staffEsc(username)}</strong>
             </div>
             <div style="font-size:.7rem;color:var(--muted);margin-bottom:6px">This user will not be able to log in until unbanned. A reason is required.</div>
@@ -3211,7 +3240,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
 
 
 
-    <!-- AUTH PAGE | Powerhouse website v2.21.36 -->
+    <!-- AUTH PAGE | Powerhouse website v2.21.38 -->
     <div id="landing-page">
         <div class="auth-shell">
             <section class="auth-promo" aria-label="Welcome to Powerhouse">
@@ -3227,10 +3256,10 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                 <h2>Sign in to Powerhouse</h2>
                 <p class="auth-subtitle">Use your Powerhouse account to continue.</p>
                 <form id="authLoginForm" onsubmit="event.preventDefault(); login();" novalidate>
-                    <div class="form-group"><label for="loginUser">Username</label><div class="auth-input-wrap"><svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><input type="text" id="loginUser" autocomplete="username" placeholder="Your username" maxlength="24" required></div></div>
-                    <div class="form-group"><label for="loginPass">Password</label><div class="auth-input-wrap"><svg class="auth-input-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input type="password" id="loginPass" autocomplete="current-password" placeholder="Enter your password" required><button type="button" class="auth-show-password" id="authShowPassword" onclick="toggleAuthPassword()" aria-label="Show password" aria-pressed="false">Show</button></div></div>
+                    <div class="form-group"><label for="loginUser">Username</label><div class="auth-input-wrap"><i data-lucide="user-round" aria-hidden="true" class="auth-input-icon"></i><input type="text" id="loginUser" autocomplete="username" placeholder="Your username" maxlength="24" required></div></div>
+                    <div class="form-group"><label for="loginPass">Password</label><div class="auth-input-wrap"><i data-lucide="lock-keyhole" aria-hidden="true" class="auth-input-icon"></i><input type="password" id="loginPass" autocomplete="current-password" placeholder="Enter your password" required><button type="button" class="auth-show-password" id="authShowPassword" onclick="toggleAuthPassword()" aria-label="Show password" aria-pressed="false">Show</button></div></div>
                     <p id="authLoginError" class="auth-error" role="alert" hidden></p>
-                    <button class="landing-btn" id="loginBtn" type="submit"><span id="authLoginButtonText">Sign in</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+                    <button class="landing-btn" id="loginBtn" type="submit"><span id="authLoginButtonText">Sign in</span><i data-lucide="arrow-right" aria-hidden="true"></i></button>
                 </form>
                 <p class="auth-bottom"><button type="button" class="auth-switch-link" onclick="switchAuthMode('register')">Create an Account <span aria-hidden="true">→</span></button></p>
                 <div class="auth-guest-divider"><span>or try Powerhouse</span></div>
@@ -3258,7 +3287,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                     </form>
                     <p class="auth-bottom">Already have an account? <button type="button" class="auth-switch-link" onclick="switchAuthMode('login')">Sign in</button></p>
                 </div>
-                <span class="auth-release">POWERHOUSE v2.21.36</span>
+                <span class="auth-release">POWERHOUSE v2.21.38</span>
             </section>
         </div>
     </div>
@@ -3270,31 +3299,31 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         <nav class="nav-group">
             <div class="nav-label">Browse</div>
             <a href="/home" class="nav-item active" id="side-home">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.2 12 3l8.5 7.2"/><path d="M5.5 9.6V20a1.5 1.5 0 0 0 1.5 1.5h10A1.5 1.5 0 0 0 18.5 20V9.6"/><path d="M9.5 21.5v-6h5v6"/></svg> Home
+                <i data-lucide="house" aria-hidden="true"></i> Home
             </a>
-            <a href="/games/all" class="nav-item" id="side-all-games" onclick="event.preventDefault();navigateTo('all-games')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span>All Games</span></a>
+            <a href="/games/all" class="nav-item" id="side-all-games" onclick="event.preventDefault();navigateTo('all-games')"><i data-lucide="layout-grid" aria-hidden="true"></i><span>All Games</span></a>
             <div class="nav-label">Social</div>
             <a href="/profile" class="nav-item" id="side-profile">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c0-3.6 3.3-6 7.5-6s7.5 2.4 7.5 6"/></svg> Profile
+                <i data-lucide="user-round" aria-hidden="true"></i> Profile
             </a>
             <a href="/friends" class="nav-item" id="side-friends">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 19.5c0-3.3 2.8-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M15.7 14.8c2.7.1 5.3 1.8 5.3 4.7"/></svg> Friends
+                <i data-lucide="users-round" aria-hidden="true"></i> Friends
             </a>
             <a href="/messages" class="nav-item" id="side-messages">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4.5 3v-3H4.5A1.5 1.5 0 0 1 3 16V7A1.5 1.5 0 0 1 4.5 5.5Z"/><path d="M8 10.5h8"/><path d="M8 14h5"/></svg> Messages <span id="messages-nav-count" class="message-nav-count" hidden></span>
+                <i data-lucide="message-square" aria-hidden="true"></i> Messages <span id="messages-nav-count" class="message-nav-count" hidden></span>
             </a>
             <div class="nav-label">More</div>
-            <a href="/blog" class="nav-item" id="side-blog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4V20a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V5A1.5 1.5 0 0 1 6 3.5Z"/><path d="M14 3.8V8h4.2"/><path d="M8 12h8"/><path d="M8 15.5h8"/><path d="M8 19h5"/></svg> Blog <span id="blog-nav-count" class="message-nav-count" hidden></span></a>
+            <a href="/blog" class="nav-item" id="side-blog"><i data-lucide="file-text" aria-hidden="true"></i> Blog <span id="blog-nav-count" class="message-nav-count" hidden></span></a>
             <a href="/settings" class="nav-item" id="side-settings">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M19.4 15a1 1 0 0 0 .2 1.1l.1.1a1.9 1.9 0 0 1 0 2.7l-.2.2a1.9 1.9 0 0 1-2.7 0l-.1-.1a1 1 0 0 0-1.1-.2 1 1 0 0 0-.6.9V20a1.9 1.9 0 0 1-1.9 1.9h-.3A1.9 1.9 0 0 1 10.9 20v-.2a1 1 0 0 0-.6-.9 1 1 0 0 0-1.1.2l-.1.1a1.9 1.9 0 0 1-2.7 0l-.2-.2a1.9 1.9 0 0 1 0-2.7l.1-.1a1 1 0 0 0 .2-1.1 1 1 0 0 0-.9-.6H5.4a1.9 1.9 0 0 1-1.9-1.9v-.3a1.9 1.9 0 0 1 1.9-1.9h.2a1 1 0 0 0 .9-.6 1 1 0 0 0-.2-1.1l-.1-.1a1.9 1.9 0 0 1 0-2.7l.2-.2a1.9 1.9 0 0 1 2.7 0l.1.1a1 1 0 0 0 1.1.2 1 1 0 0 0 .6-.9V4a1.9 1.9 0 0 1 1.9-1.9h.3A1.9 1.9 0 0 1 13.1 4v.2a1 1 0 0 0 .6.9 1 1 0 0 0 1.1-.2l.1-.1a1.9 1.9 0 0 1 2.7 0l.2.2a1.9 1.9 0 0 1 0 2.7l-.1.1a1 1 0 0 0-.2 1.1 1 1 0 0 0 .9.6h.2a1.9 1.9 0 0 1 1.9 1.9v.3a1.9 1.9 0 0 1-1.9 1.9h-.2a1 1 0 0 0-.9.6Z"/></svg> Settings
+                <i data-lucide="settings" aria-hidden="true"></i> Settings
             </a>
 
             <div class="nav-label nav-label-staff">Staff</div>
             <a href="/admin" class="nav-item" id="side-admin" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 5.6v5.2c0 4.7 2.9 8.4 7 9.9 4.1-1.5 7-5.2 7-9.9V5.6L12 3Z"/><path d="m9.2 12.3 1.9 1.9 3.8-4"/></svg> Admin
+                <i data-lucide="shield-check" aria-hidden="true"></i> Admin
             </a>
             <a href="/moderation" class="nav-item" id="side-moderation" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 5.6v5.2c0 4.7 2.9 8.4 7 9.9 4.1-1.5 7-5.2 7-9.9V5.6L12 3Z"/><path d="M12 8v4.5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor" stroke="none"/></svg> Moderation
+                <i data-lucide="shield-alert" aria-hidden="true"></i> Moderation
             </a>
         </nav>
         <div class="sidebar-footer">
@@ -3303,19 +3332,16 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                     <img class="c823-footer-icon" src="https://raw.githubusercontent.com/C823/Powerhouse/main/icons/C823%20logo.png" alt="C823" loading="lazy">
                 </a>
                 <a class="c823-footer-link classroom-footer-link" href="https://powerhouse.c1120.workers.dev" aria-label="Open Powerhouse C1120" title="Powerhouse C1120" target="_blank" rel="noopener noreferrer">
-                    <svg viewBox="0 0 24 24" class="classroom-globe-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="9"/>
-                        <path d="M3 12h18M12 3c3 2.7 4.5 5.7 4.5 9s-1.5 6.3-4.5 9M12 3c-3 2.7-4.5 5.7-4.5 9s1.5 6.3 4.5 9"/>
-                    </svg>
+                    <i data-lucide="globe" aria-hidden="true" class="classroom-globe-icon"></i>
                 </a>
             </div>
-            <div class="sidebar-release" aria-label="Powerhouse version">POWERHOUSE <span>v2.21.36</span></div>
+            <div class="sidebar-release" aria-label="Powerhouse version">POWERHOUSE <span>v2.21.38</span></div>
         </div>
     </aside>
 
     <main id="main-wrapper">
         <header>
-            <form class="search-container" id="globalSearchForm" role="search" onsubmit="submitGlobalSearch(event)"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="searchInput" name="site-search" placeholder="Search games and players…" aria-label="Search games and players" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" maxlength="80" role="combobox" aria-autocomplete="list" aria-controls="search-suggest" aria-expanded="false"><kbd class="search-kbd" aria-hidden="true">/</kbd><div id="search-suggest" role="listbox" aria-label="Suggested games" hidden></div></form>
+            <form class="search-container" id="globalSearchForm" role="search" onsubmit="submitGlobalSearch(event)"><i data-lucide="search" aria-hidden="true" class="search-icon"></i><input type="search" id="searchInput" name="site-search" placeholder="Search games and players…" aria-label="Search games and players" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" maxlength="80" role="combobox" aria-autocomplete="list" aria-controls="search-suggest" aria-expanded="false"><kbd class="search-kbd" aria-hidden="true">/</kbd><div id="search-suggest" role="listbox" aria-label="Suggested games" hidden></div></form>
             <div class="header-right">
                 <div class="user-pill-container">
                     <div class="user-pill" onclick="toggleDropdown(event)">
@@ -3358,7 +3384,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             <div class="blog-heading"><div><h1>Blog</h1><p>News, updates, and announcements from Powerhouse.</p></div><div class="blog-toolbar"><button class="blog-action" type="button" onclick="blogOpenList()">All posts</button><button class="blog-action blog-hidden" id="blog-manage-btn" type="button" onclick="blogOpenManage()">Manage posts</button></div></div>
             <div id="blog-status" class="blog-feedback" role="status" aria-live="polite"></div>
             <div id="blog-list" class="blog-card-list"></div>
-            <article id="blog-article" class="blog-panel-box blog-hidden"><button class="blog-action" onclick="blogOpenList()">← All posts</button><div id="blog-article-content"></div></article>
+            <article id="blog-article" class="blog-panel-box blog-hidden"><button class="blog-action" onclick="blogOpenList()"><i data-lucide="arrow-left" aria-hidden="true"></i> All posts</button><div id="blog-article-content"></div></article>
             <div id="blog-manage" class="blog-hidden"><div class="blog-panel-box"><div class="blog-heading"><h2>Manage posts</h2><button class="blog-action primary" onclick="blogOpenEditor()">New post</button></div><div id="blog-manage-list"></div></div></div>
             <div id="blog-editor" class="blog-panel-box blog-hidden"><div class="blog-heading"><h2 id="blog-editor-title">New post</h2><button class="blog-action" onclick="blogOpenManage()">Cancel</button></div><form id="blog-post-form" class="blog-form" onsubmit="blogSavePost(event)"><label>Title<input id="blog-title" required maxlength="180" autocomplete="off"></label><label>Tag<input id="blog-tag" maxlength="40" placeholder="Update, News, Announcement..."></label><label>Content<textarea id="blog-body" required placeholder="Write a post... Supports basic HTML and plain text."></textarea></label><label>Visibility<select id="blog-visibility"><option value="published">Published</option><option value="draft">Draft</option></select></label><div class="blog-toolbar"><button id="blog-save" class="blog-action primary" type="submit">Publish post</button><button type="button" class="blog-action" onclick="blogOpenManage()">Cancel</button></div></form></div>
           </div>
@@ -3381,11 +3407,11 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             <section id="home-featured" class="home-featured" aria-label="New on Powerhouse games" hidden></section>
             <nav id="home-categories" class="category-chips" aria-label="Browse games by category"></nav>
             <div id="home-game-sections"><section class="favorites-section" data-home-section="favorites" aria-label="Favorite games">
-                <div class="favorites-heading"><h2><a href="/favorites" onclick="event.preventDefault();navigateTo('favorites')" class="shelf-heading-link">Favorites <span aria-hidden="true">↗</span></a></h2><span id="favorites-count"></span></div>
+                <div class="favorites-heading"><h2><a href="/favorites" onclick="event.preventDefault();navigateTo('favorites')" class="shelf-heading-link">Favorites <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></h2><span id="favorites-count"></span></div>
                 <div class="favorites-grid" id="favorites-grid" aria-live="polite"></div>
             </section>
             <section class="recent-section" id="recently-played-section" data-home-section="recent" aria-label="Recently played games" hidden>
-                <div class="favorites-heading"><h2><a href="/recently-played" onclick="event.preventDefault();navigateTo('recently-played')" class="shelf-heading-link">Recently Played <span aria-hidden="true">↗</span></a></h2><span id="recently-played-count"></span></div>
+                <div class="favorites-heading"><h2><a href="/recently-played" onclick="event.preventDefault();navigateTo('recently-played')" class="shelf-heading-link">Recently Played <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></h2><span id="recently-played-count"></span></div>
                 <div class="favorites-grid" id="recently-played-grid" aria-live="polite"></div>
             </section>
             <section data-home-section="games" id="home-all-games-section" aria-label="Recommended games">
@@ -3407,7 +3433,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             <div class="all-games-filter-bar ag-toolbar" role="search" aria-label="Filter All Games">
                 <div class="ag-row">
                     <label class="ag-search" for="all-games-text-filter">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        <i data-lucide="search" aria-hidden="true"></i>
                         <span class="sr-only">Find a game</span>
                         <input type="search" id="all-games-text-filter" name="game-filter" placeholder="Find a game…" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other">
                     </label>
@@ -3419,7 +3445,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                         </select>
                     </label>
                     <button type="button" id="all-games-unblocked-toggle" class="ag-toggle" aria-pressed="false" title="Only show games verified to be unblocked">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.6-1.7"/></svg>
+                        <i data-lucide="shield-check" aria-hidden="true"></i>
                         Unblocked only
                     </button>
                     <button type="button" id="all-games-clear" class="ag-clear" hidden>Clear filters</button>
@@ -3555,7 +3581,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                             <div class="picture-group-title">Custom picture</div>
                             <p class="custom-pfp-note">Upload a compressed image (20 KB max) or paste a link. Founder approval is required before your picture goes live.</p>
                             <div class="custom-pfp-drop" id="custom-pfp-drop" role="button" tabindex="0" aria-label="Choose or drop an image for your custom profile picture">
-                                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+                                <i data-lucide="upload" aria-hidden="true"></i>
                                 <strong>Drop a picture here or browse</strong>
                                 <small>PNG, JPG, WebP • Automatically cropped and compressed • Max 8 MB input</small>
                             </div>
@@ -3575,7 +3601,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                             <summary class="picture-builtins-toggle">
                                 <span class="picture-builtins-heading">Built-in profile pictures</span>
                                 <span class="picture-builtins-subheading">Browse the default avatars</span>
-                                <svg class="picture-builtins-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                <i data-lucide="chevron-down" aria-hidden="true" class="picture-builtins-chevron"></i>
                             </summary>
                             <div class="picture-builtins-content">
                                 <div class="picture-grid" id="picture-standard-grid" aria-label="Built-in profile pictures"></div>
@@ -3662,7 +3688,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         <!-- FRIENDS VIEW -->
         <section id="friends-view" class="view-section">
             <div class="page-header page-header-actions"><div><h1 class="social-title">Social</h1><p>Your friends and friend requests.</p></div>
-                <button type="button" class="ph-header-btn" onclick="focusGlobalSearch()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 19.5c0-3.3 2.9-5.5 6.5-5.5 1.4 0 2.7.3 3.7.9"/><path d="M18 14v6M15 17h6"/></svg>Find players</button></div>
+                <button type="button" class="ph-header-btn" onclick="focusGlobalSearch()"><i data-lucide="user-round-plus" aria-hidden="true"></i>Find players</button></div>
             <div class="social-tabs" role="tablist" aria-label="Social connections">
                 <button class="social-tab active" type="button" role="tab" aria-selected="true" data-social-tab="friends" onclick="switchSocialTab('friends')">Friends</button>
                 <button class="social-tab" type="button" role="tab" aria-selected="false" data-social-tab="requests" onclick="switchSocialTab('requests')">Requests <span id="pending-requests-badge" class="requests-count" hidden></span></button>
@@ -3851,17 +3877,83 @@ function adminSetBanner(){return staffLegacySaveBanner();}
     <!-- Phone navigation: bottom tabs plus the sidebar as a slide-out menu. -->
     <div id="nav-backdrop" aria-hidden="true"></div>
     <nav id="mobile-tabbar" aria-label="Main">
-        <a href="/home" class="tab-btn" data-tab="home" onclick="event.preventDefault();navigateTo('home')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.2 12 3l8.5 7.2"/><path d="M5.5 9.6V20a1.5 1.5 0 0 0 1.5 1.5h10A1.5 1.5 0 0 0 18.5 20V9.6"/><path d="M9.5 21.5v-6h5v6"/></svg>Home</a>
-        <a href="/games/all" class="tab-btn" data-tab="all-games" onclick="event.preventDefault();navigateTo('all-games')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>Games</a>
-        <button type="button" class="tab-btn" data-tab="search" onclick="focusGlobalSearch()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
-        <a href="/messages" class="tab-btn" data-tab="messages" onclick="event.preventDefault();navigateTo('messages')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4.5 3v-3H4.5A1.5 1.5 0 0 1 3 16V7A1.5 1.5 0 0 1 4.5 5.5Z"/></svg>Messages</a>
-        <button type="button" class="tab-btn" id="tab-menu" aria-controls="sidebar" aria-expanded="false" onclick="setNavOpen(!document.body.classList.contains('nav-open'))"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        <a href="/home" class="tab-btn" data-tab="home" onclick="event.preventDefault();navigateTo('home')"><i data-lucide="house" aria-hidden="true"></i>Home</a>
+        <a href="/games/all" class="tab-btn" data-tab="all-games" onclick="event.preventDefault();navigateTo('all-games')"><i data-lucide="layout-grid" aria-hidden="true"></i>Games</a>
+        <button type="button" class="tab-btn" data-tab="search" onclick="focusGlobalSearch()"><i data-lucide="search" aria-hidden="true"></i>Search</button>
+        <a href="/messages" class="tab-btn" data-tab="messages" onclick="event.preventDefault();navigateTo('messages')"><i data-lucide="message-square" aria-hidden="true"></i>Messages</a>
+        <button type="button" class="tab-btn" id="tab-menu" aria-controls="sidebar" aria-expanded="false" onclick="setNavOpen(!document.body.classList.contains('nav-open'))"><i data-lucide="menu" aria-hidden="true"></i>Menu</button>
     </nav>
 
 <script>
+        // v2.21.38: local-file-friendly navigation. A browser cannot push /home
+        // onto a file:/// URL, so local pages use #/home instead. Hosted Workers
+        // still use the original clean URLs without any behavior changes.
+        const POWERHOUSE_LOCAL_FILE = location.protocol === 'file:';
+        const POWERHOUSE_LOCAL_DOCUMENT = location.href.split('#')[0];
+        if (POWERHOUSE_LOCAL_FILE) {
+            const nativePush = history.pushState.bind(history);
+            const nativeReplace = history.replaceState.bind(history);
+            const fileRoute = value => {
+                if (value == null) return value;
+                const path = String(value);
+                return path.startsWith('/') ? '#' + path : path;
+            };
+            history.pushState = (state, title, url) => nativePush(state, title, fileRoute(url));
+            history.replaceState = (state, title, url) => nativeReplace(state, title, fileRoute(url));
+            // Keep ordinary links usable when the HTML is double-clicked. This
+            // also prevents the browser from opening nonexistent file:///home URLs.
+            document.addEventListener('click', event => {
+                if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                const anchor = event.target.closest?.('a[href]');
+                if (!anchor || anchor.hasAttribute('download')) return;
+                const href = anchor.getAttribute('href') || '';
+                let path = href.startsWith('/') ? href : null;
+                if (!path && href.startsWith(POWERHOUSE_LOCAL_DOCUMENT + '#/')) path = href.slice(POWERHOUSE_LOCAL_DOCUMENT.length + 1);
+                if (!path && href.startsWith('#/')) path = href.slice(1);
+                if (!path) return;
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                if (path === '/profile' || anchor.id === 'home-own-profile-link' || anchor.id === 'side-profile' || anchor.id === 'dropdown-profile-link') {
+                    navigateProfile(user.username);
+                } else {
+                    history.pushState({}, '', path);
+                    routeFromURL();
+                }
+            }, true);
+            // Ensure right-click > Open link in new tab and copied links also
+            // point back into the same local HTML file, not the file-system root.
+            const fixLocalLinks = root => {
+                const nodes = root?.matches?.('a[href]') ? [root] : [...(root?.querySelectorAll?.('a[href]') || [])];
+                for (const link of nodes) {
+                    const href = link.getAttribute('href');
+                    if (href && href.startsWith('/')) link.setAttribute('href', POWERHOUSE_LOCAL_DOCUMENT + '#' + href);
+                }
+            };
+            const localLinkObserver = new MutationObserver(records => {
+                for (const record of records) {
+                    if (record.type === 'attributes') fixLocalLinks(record.target);
+                    else for (const node of record.addedNodes) if (node.nodeType === 1) fixLocalLinks(node);
+                }
+            });
+            document.addEventListener('DOMContentLoaded', () => {
+                fixLocalLinks(document);
+                localLinkObserver.observe(document, {subtree:true, childList:true, attributes:true, attributeFilter:['href']});
+            }, {once:true});
+        }
+        function powerhousePathname() {
+            return POWERHOUSE_LOCAL_FILE ? (location.hash.startsWith('#/') ? location.hash.slice(1).split('?')[0] : '/') : location.pathname;
+        }
+        function powerhouseSearch() {
+            if (!POWERHOUSE_LOCAL_FILE) return location.search;
+            const index = location.hash.indexOf('?');
+            return index < 0 ? '' : location.hash.slice(index);
+        }
+        function powerhouseRouteLink(path) {
+            return POWERHOUSE_LOCAL_FILE ? POWERHOUSE_LOCAL_DOCUMENT + '#' + path : path;
+        }
         const API_BASE = 'https://powerhouse-api.c823.workers.dev';
         const PFP_BASE = 'https://raw.githubusercontent.com/C823/powerhouse/main/profileicons/';
-        // v2.21.36: one transparent avatar template, with a consistent color per account.
+        // v2.21.38: one transparent avatar template, with a consistent color per account.
         // Upload profileicons/default_template.png (transparent foreground) to the repository.
         const DEFAULT_PFP = PFP_BASE + 'default_template.png';
         const DEFAULT_AVATAR_COLORS = [
@@ -3913,7 +4005,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             try { return localStorage.getItem(key); } catch (error) { return null; }
         }
         let user = { token: safeStorageGet('ph_token'), username: safeStorageGet('ph_username'), pfp: safeStorageGet('ph_pfp') };
-        // v2.21.36 — Mandatory, site-wide ban / warning dialog.
+        // v2.21.38 — Mandatory, site-wide ban / warning dialog.
         let moderationRequestInFlight = false;
         let moderationLastStatus = null;
         let moderationLastToken = null;
@@ -3985,8 +4077,8 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             const unchanged=el.dataset.moderationKey===displayKey;
             el.dataset.moderationKey=displayKey;
             q('ph-moderation-symbol').innerHTML=banned
-                ?'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6 18.4 18.4"/></svg>'
-                :'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.8 2.5 17.5a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4.5M12 17h.01"/></svg>';
+                ?'<i data-lucide="ban" aria-hidden="true"></i>'
+                :'<i data-lucide="triangle-alert" aria-hidden="true"></i>';
             q('ph-moderation-dialog').dataset.mode=banned?'ban':'warning';
             q('ph-moderation-title').textContent=banned?'You have been banned':'You have received a warning';
             q('ph-moderation-description').textContent=banned?'Your account has been suspended from Powerhouse. You cannot use the site while banned.':'You must read and acknowledge this moderator warning before using Powerhouse.';
@@ -4742,7 +4834,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                     fetchUserData(); fetchHomeFriends(); loadStaffPermissions().catch(console.warn);
                 } else authLoginFeedback(data.error || 'Incorrect username or password.');
             } catch(e) { authLoginFeedback('Unable to connect. Please try again.'); }
-            finally { if (btn) { btn.disabled = false; btn.innerHTML = '<span id="authLoginButtonText">Sign in</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>'; } }
+            finally { if (btn) { btn.disabled = false; btn.innerHTML = '<span id="authLoginButtonText">Sign in</span><i data-lucide="arrow-right" aria-hidden="true"></i>'; } }
         }
 
         function homeGreeting(name) {
@@ -4751,7 +4843,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             return name ? `${part}, ${name}` : part;
         }
 
-        // ── Home: New on Powerhouse carousel (v2.21.36).
+        // ── Home: New on Powerhouse carousel (v2.21.38).
         // Only games explicitly marked new: true appear while new games exist.
         // Reuses the existing game launch and details handlers.
         let homeFeaturedGames = [];
@@ -4795,7 +4887,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             const actions = document.createElement('div'); actions.className = 'featured-actions';
             const play = document.createElement('a'); play.className = 'featured-btn primary';
             play.href = game.link; play.target = '_blank'; play.rel = 'noopener noreferrer';
-            play.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>';
+            play.innerHTML = '<i data-lucide="play" aria-hidden="true"></i>';
             play.append('Play now');
             play.addEventListener('click', event => launchPowerhouseGame(game, event, 'direct'));
             const details = document.createElement('a'); details.className = 'featured-btn';
@@ -4807,7 +4899,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             if (games.length > 1) {
                 const controls = document.createElement('div'); controls.className = 'featured-carousel-controls';
                 const previous = document.createElement('button'); previous.type = 'button';
-                previous.className = 'featured-carousel-arrow'; previous.textContent = '‹';
+                previous.className = 'featured-carousel-arrow'; previous.innerHTML = '<i data-lucide="chevron-left" aria-hidden="true"></i>';
                 previous.setAttribute('aria-label', 'Previous new game');
                 previous.addEventListener('click', () => { showHomeFeaturedSlide(homeFeaturedIndex - 1); startHomeFeaturedTimer(); });
                 const dots = document.createElement('div'); dots.className = 'featured-carousel-dots';
@@ -4823,7 +4915,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
                 const counter = document.createElement('span'); counter.className = 'featured-carousel-count';
                 counter.textContent = `${homeFeaturedIndex + 1} / ${games.length}`;
                 const next = document.createElement('button'); next.type = 'button';
-                next.className = 'featured-carousel-arrow'; next.textContent = '›';
+                next.className = 'featured-carousel-arrow'; next.innerHTML = '<i data-lucide="chevron-right" aria-hidden="true"></i>';
                 next.setAttribute('aria-label', 'Next new game');
                 next.addEventListener('click', () => { showHomeFeaturedSlide(homeFeaturedIndex + 1); startHomeFeaturedTimer(); });
                 controls.append(previous, dots, counter, next);
@@ -5210,6 +5302,11 @@ button,a{font:inherit}
 #ph-hint strong{display:block;color:var(--text);font-size:14px;margin-bottom:2px}
 @media(max-width:700px){#ph-logo,.ph-divider,.ph-sub,#ph-bar .label{display:none}#ph-bar{gap:10px;padding:0 10px}#ph-bar .ph-btn{padding:0;width:38px}#ph-hint{flex-wrap:wrap;padding:14px}#ph-hint p{flex:1 1 calc(100% - 50px)}#ph-hint-direct,#ph-retry{order:1;flex:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:2s!important}}`;doc.head.append(style);
+                // Load the same Lucide library into the standalone about:blank game window.
+                const lucideScript=doc.createElement('script');
+                lucideScript.src='https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js';
+                lucideScript.onload=()=>{try{tab.lucide.createIcons({attrs:{'stroke-width':2}});}catch(_){}};
+                doc.head.append(lucideScript);
                 // Static markup only; game data is filled in below with textContent/attributes.
                 doc.body.innerHTML=`
 <header id="ph-bar">
@@ -5218,11 +5315,11 @@ button,a{font:inherit}
   <img id="ph-thumb" alt="">
   <div class="ph-titles"><span id="ph-title"></span><span class="ph-sub">Playing on Powerhouse</span></div>
   <nav class="ph-actions" aria-label="Game controls">
-    <button id="ph-reload" class="ph-btn icon" type="button" title="Reload game" aria-label="Reload game"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button>
-    <button id="ph-full" class="ph-btn icon" type="button" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-    <button id="ph-hide" class="ph-btn icon" type="button" title="Hide bar" aria-label="Hide bar"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button>
-    <a id="ph-direct" class="ph-btn" target="_blank" rel="noopener noreferrer" title="Open the game in a normal tab"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="label">Open Direct</span></a>
-    <button id="ph-close" class="ph-btn primary" type="button" title="Close tab"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="label">Close</span></button>
+    <button id="ph-reload" class="ph-btn icon" type="button" title="Reload game" aria-label="Reload game"><i data-lucide="rotate-cw" aria-hidden="true"></i></button>
+    <button id="ph-full" class="ph-btn icon" type="button" title="Fullscreen" aria-label="Fullscreen"><i data-lucide="maximize" aria-hidden="true"></i></button>
+    <button id="ph-hide" class="ph-btn icon" type="button" title="Hide bar" aria-label="Hide bar"><i data-lucide="chevron-up" aria-hidden="true"></i></button>
+    <a id="ph-direct" class="ph-btn" target="_blank" rel="noopener noreferrer" title="Open the game in a normal tab"><i data-lucide="external-link" aria-hidden="true"></i><span class="label">Open Direct</span></a>
+    <button id="ph-close" class="ph-btn primary" type="button" title="Close tab"><i data-lucide="x" aria-hidden="true"></i><span class="label">Close</span></button>
   </nav>
 </header>
 <button id="ph-show" class="ph-btn" type="button" hidden>Show bar</button>
@@ -5233,7 +5330,7 @@ button,a{font:inherit}
     <p><strong>Game blank or not loading?</strong>Some sites block being loaded inside another page. Open it directly instead.</p>
     <a id="ph-hint-direct" class="ph-btn primary" target="_blank" rel="noopener noreferrer">Open Direct</a>
     <button id="ph-retry" class="ph-btn" type="button">Try again</button>
-    <button id="ph-hint-close" class="ph-btn icon" type="button" aria-label="Dismiss"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button id="ph-hint-close" class="ph-btn icon" type="button" aria-label="Dismiss"><i data-lucide="x" aria-hidden="true"></i></button>
   </div>
 </main>`;
                 const title=game.title||'Game', thumb=String(game.thumb||'');
@@ -5384,8 +5481,8 @@ button,a{font:inherit}
                 const makeLaunchButton=(text,mode,secondary=false)=>{
                     const button=document.createElement('a');button.className='gp-btn'+(secondary?'':' primary');
                     button.innerHTML=secondary
-                        ?'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 8.5h17"/></svg>'
-                        :'<svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M7 4.5v15l12-7.5z"/></svg>';
+                        ?'<i data-lucide="panel-top" aria-hidden="true"></i>'
+                        :'<i data-lucide="play" aria-hidden="true" class="fill"></i>';
                     const label=document.createElement('span');label.textContent=text;button.append(label);
                     if(canLaunch){button.href=launch;button.target='_blank';button.rel='noopener noreferrer';button.addEventListener('click',event=>launchPowerhouseGame(game,event,mode));}
                     else{button.href='#';button.setAttribute('aria-disabled','true');button.addEventListener('click',event=>event.preventDefault());button.title='No playable link available';}
@@ -5397,14 +5494,14 @@ button,a{font:inherit}
                 // Favorite + copy link as small icon buttons beside the play buttons.
                 const isFav=()=>favoriteGames.some(g=>String(g.title||'').toLowerCase()===String(game.title||'').toLowerCase());
                 const fav=document.createElement('button');fav.type='button';fav.className='gp-icon-btn gp-fav';
-                fav.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.7 2.88 5.83 6.43.94-4.66 4.54 1.1 6.41L12 17.4l-5.75 3.02 1.1-6.41L2.69 9.47l6.43-.94Z"/></svg>';
+                fav.innerHTML='<i data-lucide="star" aria-hidden="true"></i>';
                 const syncFav=()=>{const on=isFav();fav.setAttribute('aria-pressed',String(on));fav.setAttribute('aria-label',on?'Remove from favorites':'Add to favorites');fav.title=on?'Remove from favorites':'Add to favorites';};
                 syncFav();fav.addEventListener('click',()=>{toggleGameFavorite(game);syncFav();});
                 const share=document.createElement('button');share.type='button';share.className='gp-icon-btn';share.setAttribute('aria-label','Copy link to this game');share.title='Copy link';
-                share.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg>';
+                share.innerHTML='<i data-lucide="link" aria-hidden="true"></i>';
                 const shareNote=document.createElement('span');shareNote.className='gp-share-note';shareNote.setAttribute('role','status');
                 share.addEventListener('click',async()=>{
-                    try{await navigator.clipboard.writeText(location.origin+gamePath(game));shareNote.textContent='Link copied';}
+                    try{await navigator.clipboard.writeText(powerhouseRouteLink(gamePath(game)));shareNote.textContent='Link copied';}
                     catch(e){shareNote.textContent='Copy failed';}
                     clearTimeout(share._t);share._t=setTimeout(()=>{shareNote.textContent='';},2000);
                 });
@@ -5522,7 +5619,7 @@ button,a{font:inherit}
             return panel;
         }
         async function renderSearchPage() {
-            const q = (new URLSearchParams(location.search).get('q') || '').trim().slice(0,80);
+            const q = (new URLSearchParams(powerhouseSearch()).get('q') || '').trim().slice(0,80);
             const seq = ++searchPageSequence;
             const input = document.getElementById('searchInput');
             if (input) input.value = q;
@@ -5792,7 +5889,7 @@ button,a{font:inherit}
             const active=favoriteGames.some(g=>String(g.title||'').toLowerCase()===String(game.title||'').toLowerCase());
             button.setAttribute('aria-pressed',String(active));button.setAttribute('aria-label',`${active?'Remove':'Add'} ${game.title} ${active?'from':'to'} favorites`);
             button.title=active?'Remove from Favorites':'Add to Favorites';
-            button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.7 2.88 5.83 6.43.94-4.66 4.54 1.1 6.41L12 17.4l-5.75 3.02 1.1-6.41L2.69 9.47l6.43-.94Z"/></svg>';
+            button.innerHTML='<i data-lucide="star" aria-hidden="true"></i>';
             button.addEventListener('click',()=>toggleGameFavorite(game));
             wrapper.append(link,button);
             if (isNewGame(game)) wrapper.append(createNewGameTag());
@@ -5839,7 +5936,7 @@ button,a{font:inherit}
                 .map(x=>x.game);
         }
         let allGamesRequest = 0;
-        // v2.21.36 — complete category grids with lightweight client-side filters.
+        // v2.21.38 — complete category grids with lightweight client-side filters.
         let allGamesCategoryFilter = '';
         let allGamesUnblockedFilter = 'all';
         let allGamesTextFilter = '';
@@ -6224,7 +6321,7 @@ button,a{font:inherit}
                 }
                 const href = profileURL(name);
                 rememberProfile(name, pfp);
-                return `<div class="social-card" style="animation-delay:${Math.min(i,12)*35}ms"><a class="social-profile-link" href="${escapeText(href)}" data-profile-link="${escapeText(name)}"><img alt="${escapeText(name)} avatar" src="${escapeText(socialAvatar(pfp))}" style="${defaultAvatarStyle(pfp,name)}" onerror="this.onerror=null;this.src='${themeDefaultPfp()}'"><span class="social-card-name">${escapeText(name)}${lookupUserBadge(name,true)}</span></a><span class="social-card-actions">${tab === 'friends' ? `<button type="button" class="social-msg" data-message-friend="${i}" aria-label="Message ${escapeText(name)}" title="Message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4.5 3v-3H4.5A1.5 1.5 0 0 1 3 16V7A1.5 1.5 0 0 1 4.5 5.5Z"/></svg></button>` : ''}${action}</span></div>`;
+                return `<div class="social-card" style="animation-delay:${Math.min(i,12)*35}ms"><a class="social-profile-link" href="${escapeText(href)}" data-profile-link="${escapeText(name)}"><img alt="${escapeText(name)} avatar" src="${escapeText(socialAvatar(pfp))}" style="${defaultAvatarStyle(pfp,name)}" onerror="this.onerror=null;this.src='${themeDefaultPfp()}'"><span class="social-card-name">${escapeText(name)}${lookupUserBadge(name,true)}</span></a><span class="social-card-actions">${tab === 'friends' ? `<button type="button" class="social-msg" data-message-friend="${i}" aria-label="Message ${escapeText(name)}" title="Message"><i data-lucide="message-square" aria-hidden="true"></i></button>` : ''}${action}</span></div>`;
             }).join('');
             panel.querySelectorAll('[data-profile-link]').forEach(link => { bindProfileHref(link,link.dataset.profileLink); link.addEventListener('click', event => {
                 if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
@@ -6484,7 +6581,7 @@ button,a{font:inherit}
         }
 
 
-        // v2.21.36 - KV-backed direct messages (existing /social/* API)
+        // v2.21.38 - KV-backed direct messages (existing /social/* API)
         let messageConversations = [];
         let activeMessagePeer = '';
         let messagesLoadSequence = 0;
@@ -6540,7 +6637,7 @@ button,a{font:inherit}
         async function openMessagesPage() {
             if(!messagesHasPage())return;
             messageSetFeedback();
-            const peer=new URLSearchParams(location.search).get('to');
+            const peer=new URLSearchParams(powerhouseSearch()).get('to');
             try {await loadMessagesList({openPeer:peer||activeMessagePeer||''});}
             catch(e){messageSetFeedback(e.message);}
             if(messagesPoller)clearInterval(messagesPoller);
@@ -6560,7 +6657,7 @@ button,a{font:inherit}
             messageSetFeedback();
             const row=messageConversations.find(r=>String(r.username||r.with).toLowerCase()===peer);
             const header=document.getElementById('messages-chat-header');header.replaceChildren();header.hidden=false;
-            const back=document.createElement('button');back.className='messages-back';back.type='button';back.textContent='←';back.setAttribute('aria-label','Back to conversations');back.onclick=()=>document.getElementById('messages-shell').classList.remove('chat-open');
+            const back=document.createElement('button');back.className='messages-back';back.type='button';back.innerHTML='<i data-lucide="arrow-left" aria-hidden="true"></i>';back.setAttribute('aria-label','Back to conversations');back.onclick=()=>document.getElementById('messages-shell').classList.remove('chat-open');
             const link=document.createElement('a');link.href='/home';bindProfileHref(link,peer);
             link.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();navigateProfile(peer);};
             const pic=document.createElement('img');pic.className='messages-header-avatar';setAvatarImage(pic,row?.pfp,row?.username||row?.from||row?.name||'');pic.alt='';
@@ -6612,7 +6709,7 @@ button,a{font:inherit}
         });
 
 
-        // Blog v2.21.36 — uses the original /blog/* KV-backed API.
+        // Blog v2.21.38 — uses the original /blog/* KV-backed API.
         let blogPosts=[], blogAdminPosts=[], blogCanManage=false, blogEditingId=null, blogRequest=0;
         const blogEscape = value => String(value??'').replace(/[&<>"']/g, x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
         const blogDate = value => {const d=new Date(value);return Number.isNaN(d.getTime())?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});};
@@ -6626,7 +6723,7 @@ button,a{font:inherit}
         function blogRenderList(){const el=document.getElementById('blog-list');if(!blogPosts.length){el.innerHTML='<div class="blog-empty">No blog posts yet.</div>';return;}el.innerHTML=blogPosts.map((post,index)=>`<button class="blog-feed-card" type="button" onclick="blogOpenArticle(${index})">${post.tag?`<span class="blog-tag">${blogEscape(post.tag)}</span>`:''}<h2>${blogEscape(post.title)}</h2><div class="blog-meta">${blogEscape(blogDate(post.createdAt))} · ${blogEscape(post.author||'Powerhouse')}</div><p>${blogEscape(String(post.body||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').slice(0,230))}</p></button>`).join('');}
         // Strictly sanitize the old blog HTML before rendering it.
         function blogSafeBody(raw){const parser=new DOMParser();const doc=parser.parseFromString('<div>'+String(raw||'')+'</div>','text/html');const allowed=new Set(['DIV','P','BR','H1','H2','H3','H4','STRONG','B','EM','I','U','S','UL','OL','LI','BLOCKQUOTE','CODE','PRE','A','HR']);
-            const clean=node=>{for(const child of [...node.childNodes]){if(child.nodeType===8){child.remove();continue;}if(child.nodeType!==1)continue;if(!allowed.has(child.tagName)){const text=doc.createTextNode(child.textContent||'');child.replaceWith(text);continue;}const link=child.tagName==='A'?child.getAttribute('href'):null;for(const attr of [...child.attributes])child.removeAttribute(attr.name);if(link){try{const uri=new URL(link,location.origin);if(['https:','http:'].includes(uri.protocol)){child.setAttribute('href',uri.href);child.setAttribute('target','_blank');child.setAttribute('rel','noopener noreferrer');}}catch{}}clean(child);}};clean(doc.body);return doc.body.innerHTML;}
+            const clean=node=>{for(const child of [...node.childNodes]){if(child.nodeType===8){child.remove();continue;}if(child.nodeType!==1)continue;if(!allowed.has(child.tagName)){const text=doc.createTextNode(child.textContent||'');child.replaceWith(text);continue;}const link=child.tagName==='A'?child.getAttribute('href'):null;for(const attr of [...child.attributes])child.removeAttribute(attr.name);if(link){try{const uri=new URL(link,POWERHOUSE_LOCAL_FILE ? POWERHOUSE_LOCAL_DOCUMENT : location.origin);if(['https:','http:'].includes(uri.protocol)){child.setAttribute('href',uri.href);child.setAttribute('target','_blank');child.setAttribute('rel','noopener noreferrer');}}catch{}}clean(child);}};clean(doc.body);return doc.body.innerHTML;}
         function blogOpenArticle(index){const post=blogPosts[index];if(!post)return;blogMessage('');blogShow('article');document.getElementById('blog-article-content').innerHTML=`${post.tag?`<p><span class="blog-tag">${blogEscape(post.tag)}</span></p>`:''}<h1 class="blog-article-title">${blogEscape(post.title)}</h1><p class="blog-meta">${blogEscape(blogDate(post.createdAt))} · by ${blogEscape(post.author||'Powerhouse')}</p><div class="blog-article-body">${blogSafeBody(post.body)}</div>`;}
         function blogOpenList(){blogMessage('');blogShow('list');}
         async function blogOpenManage(){if(!blogCanManage)return;blogMessage('');blogShow('manage');const list=document.getElementById('blog-manage-list');list.textContent='Loading…';try{const data=await blogFetch('/blog/admin/posts');blogAdminPosts=data.posts||[];list.innerHTML=blogAdminPosts.length?blogAdminPosts.map((p,i)=>`<div class="blog-manage-row"><div><strong>${blogEscape(p.title)}</strong><div class="blog-meta">${blogEscape(p.status)} · ${blogEscape(blogDate(p.createdAt))}</div></div><div class="blog-toolbar"><button class="blog-action" onclick="blogOpenEditor(${i})">Edit</button><button class="blog-action danger" onclick="blogDeletePost(${i})">Delete</button></div></div>`).join(''):'No posts yet.';}catch(e){blogMessage(e.message,true);list.textContent='Could not load posts.';}}
@@ -6670,7 +6767,7 @@ button,a{font:inherit}
             if (username && typeof username === 'string' && pfp) knownProfiles.set(username.toLowerCase(), {username,pfp});
         }
         function parseRoute() {
-            const path = location.pathname.replace(/\/+$/, '') || '/';
+            const path = powerhousePathname().replace(/\/+$/, '') || '/';
             if (path.toLowerCase() === '/games/all') return {page:'all-games'};
             const gameMatch=path.match(/^\/games\/([a-z0-9]+(?:-[a-z0-9]+)*)$/i);
             if(gameMatch)return {page:'game',slug:gameMatch[1].toLowerCase()};
@@ -6774,7 +6871,7 @@ button,a{font:inherit}
                 }
             }
         }
-        // v2.21.36: Public favorites come from the profile API; never read the viewer's
+        // v2.21.38: Public favorites come from the profile API; never read the viewer's
         // local Favorites when displaying another account's profile.
         let profileFavoritesSequence = 0;
         // Profile banner mirrors whatever picture the avatar ends up showing (including fallbacks).
@@ -6824,7 +6921,7 @@ button,a{font:inherit}
             const trigger=document.createElement('button');trigger.type='button';trigger.className='profile-name-history-trigger';
             trigger.setAttribute('aria-label','Show previous usernames');
             trigger.setAttribute('aria-describedby','profile-username-history-tooltip');
-            trigger.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>';
+            trigger.innerHTML='<i data-lucide="clock-3" aria-hidden="true"></i>';
             const tooltip=document.createElement('span');tooltip.className='profile-name-history-tooltip';
             tooltip.id='profile-username-history-tooltip';tooltip.setAttribute('role','tooltip');
             const label=document.createElement('strong');label.textContent=names.length===1?'Previous username':'Previous usernames';tooltip.append(label);
@@ -6966,7 +7063,7 @@ button,a{font:inherit}
                 if (route.page === 'profile' && route.username) { navigateProfile(route.username); return; }
             }
             if (!user.token && !isGuest() && !['sign-in','profile','not-found','invalid-profile','game','blog'].includes(route.page)) {
-                try { sessionStorage.setItem('ph_return_to',location.pathname + location.search); } catch(e) {}
+                try { sessionStorage.setItem('ph_return_to',powerhousePathname() + powerhouseSearch()); } catch(e) {}
                 history.replaceState({},'', '/sign-in'); route = {page:'sign-in'};
             }
             if (route.page === 'sign-in' && (user.token || isGuest())) {
@@ -6997,7 +7094,7 @@ button,a{font:inherit}
             }
             if (page === 'sign-in' && (user.token || isGuest())) page = 'home';
             const target = page === 'all-games' ? '/games/all' : '/' + page;
-            if (location.pathname !== target) history[replace ? 'replaceState' : 'pushState']({},'',target);
+            if (powerhousePathname() !== target) history[replace ? 'replaceState' : 'pushState']({},'',target);
             routeFromURL();
         }
         async function navigateProfile(username) {
@@ -7005,13 +7102,13 @@ button,a{font:inherit}
             try {
                 const id=await resolveProfileId(username);
                 const target=`/users/${id}/profile`;
-                if(location.pathname!==target)history.pushState({},'',target);
+                if(powerhousePathname()!==target)history.pushState({},'',target);
                 routeFromURL();
             }catch(error){console.warn('Profile navigation:',error);navigateTo('home');}
         }
         function showPage(page) { navigateTo(page); }
         // Keep same-origin links inside this app regardless of any upstream <base> tag.
-        document.querySelectorAll('#sidebar a[href^="/"], #user-dropdown a[href^="/"]').forEach(link => {
+        document.querySelectorAll(POWERHOUSE_LOCAL_FILE ? 'a[data-disabled-in-local-file-mode]' : '#sidebar a[href^="/"], #user-dropdown a[href^="/"]').forEach(link => {
             link.addEventListener('click', event => {
                 if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
                 const target = new URL(link.getAttribute('href'), location.origin);
@@ -7025,9 +7122,10 @@ button,a{font:inherit}
             });
         });
         window.addEventListener('popstate', routeFromURL);
+        if (POWERHOUSE_LOCAL_FILE) window.addEventListener('hashchange', routeFromURL);
 
 
-        // v2.21.36 — The root loader reads this account-scoped local preference.
+        // v2.21.38 — The root loader reads this account-scoped local preference.
         function gamesLandingPreferenceKey(name=user.username) {
             return 'powerhouse:defaultGamesLanding:'+(name||'guest').toLowerCase();
         }
@@ -7057,7 +7155,7 @@ button,a{font:inherit}
                 accountSavedData={...(accountSavedData||{}),settings:{...(accountSavedData?.settings||{}),defaultGamesLanding:enabled}};
             }catch(error){console.warn('Default landing preference saved locally; KV sync failed:',error);}
         }
-        // v2.21.36 — Per-user Home section order and visibility.
+        // v2.21.38 — Per-user Home section order and visibility.
         const HOME_LAYOUT_DEFAULT = ['favorites','recent','games','all'];
         const HOME_LAYOUT_LABELS = {favorites:'Favorites',recent:'Recently Played',games:'Recommended',all:'All Games'};
         let homeLayout = {order:[...HOME_LAYOUT_DEFAULT], visible:{favorites:true,recent:true,games:true,all:false}, hideProfile:false, cardSize:'wide', compactSidebar:true, sidebarChoice:false};
@@ -7121,8 +7219,8 @@ button,a{font:inherit}
                 const note=document.createElement('div');note.className='layout-editor-row-note';note.textContent='Position '+(i+1);
                 text.append(note);
                 const moves=document.createElement('div');moves.className='layout-editor-move';
-                for(const [label,delta] of [['↑',-1],['↓',1]]) {
-                    const btn=document.createElement('button');btn.type='button';btn.textContent=label;
+                for(const [label,delta] of [['arrow-up',-1],['arrow-down',1]]) {
+                    const btn=document.createElement('button');btn.type='button';btn.innerHTML='<i data-lucide="'+label+'" aria-hidden="true"></i>';
                     btn.title=delta<0?'Move up':'Move down';btn.setAttribute('aria-label',btn.title+' '+HOME_LAYOUT_LABELS[key]);
                     btn.disabled=i+delta<0 || i+delta>=homeLayout.order.length;
                     btn.onclick=()=>moveHomeSection(key,delta);moves.append(btn);
