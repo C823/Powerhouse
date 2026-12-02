@@ -734,7 +734,7 @@
   {
     "title": "Half Life",
     "category": "Action",
-    "desc": "Named Game of the Year by over 50 publications, Valve's debut title blends action and adventure with award-winning technology to create a frighteningly realistic world where players must think to survive. Also includes an exciting multiplayer mode that allows you to play against friends and enemies around the world.",
+    "desc": "Half-Life is a 1998 first-person shooter game developed by Valve Corporation and published by Sierra Studios for Windows. It was Valve's debut product and the first game in the Half-Life series. The player controls Gordon Freeman, a theoretical physicist who must escape from the Black Mesa Research Facility after it is overrun by aliens following a disastrous scientific experiment. Its gameplay consists of combat, exploration and puzzles.",
     "thumb": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.cloudflare.steamstatic.com%2Fhalf-life.com%2Fimages%2Fhalflife25%2FHLwallpaper01_16x9.jpg&f=1&nofb=1&ipt=937206752d005f5c8299ea50fe3bd82d25fef15d34b89280a4a609761805e0ed&ipo=images",
     "link": "https://pixelsuft.github.io/hl/xash.html#150",
     "verified": false,
