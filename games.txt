@@ -933,7 +933,7 @@
   },
   {
     "title": "Half Life 2",
-    "category": "Arcade",
+    "category": "Action",
     "desc": "Half-Life 2 is a 2004 first-person shooter game developed and published by Valve Corporation. It was published for Windows on November 16, 2004, on Valve's digital distribution service, Steam. Like the original Half-Life, Half-Life 2 combines combat, puzzles and storytelling, and adds features such as vehicles and physics-based gameplay. The player controls Gordon Freeman, who joins a resistance effort to liberate Earth from the alien Combine empire.",
     "thumb": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.fastly.steamstatic.com%2Fhalf-life.com%2Fimages%2Fhalflife220%2Ft_hl2wallpaper02_16x9.jpg&f=1&nofb=1&ipt=1ed2bc6580bc13bacf54fe99d49698c710c4042206967a4951241e030047ae70&ipo=images",
     "link": "https://webport.pw/",
@@ -944,7 +944,7 @@
   },
   {
     "title": "Portal",
-    "category": "Arcade",
+    "category": "Puzzle",
     "desc": "Portal is a 2007 puzzle-platform game developed and published by Valve. It was originally released in a bundle, The Orange Box, for Windows, Xbox 360 and PlayStation 3, and has been ported to other systems, including Mac OS X, Linux, Android, and Nintendo Switch. Portal is a first person game.",
     "thumb": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic1.millenium.org%2Farticles%2F9%2F39%2F57%2F39%2F%40%2F1637902-portal-1-featured-article_image_t-1.jpg&f=1&nofb=1&ipt=c0808d6e426005646be4cba8dd6c17135463f6307ddab9ad8f8afb5691e39359&ipo=images",
     "link": "https://webport.pw/",
