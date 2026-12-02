@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Powerhouse</title>
-<meta content="2.22.17" name="powerhouse-site-version"/>
+<meta content="2.22.18" name="powerhouse-site-version"/>
 <link href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009" id="faviconEl" rel="icon" sizes="any" type="image/png"/>
 <link href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009" rel="shortcut icon" type="image/png"/>
 <link href="https://cdn.jsdelivr.net/gh/C823/powerhouse@main/icons/POWERHOUSE-icon.png?v=20261009" rel="apple-touch-icon"/>
@@ -52,7 +52,7 @@
 
         button, input, textarea, select { font-family: inherit; }
 
-        /* --- AUTH PAGE — website v2.22.17 --- */
+        /* --- AUTH PAGE — website v2.22.18 --- */
         #landing-page { position:fixed; inset:0; z-index:5000; display:none; align-items:center; justify-content:center; overflow:auto; padding:32px 22px; color:#eee; background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.6)),url('https://files.enderman.ch/wallpapers/Moonlight.png') center center / cover no-repeat fixed #090b12; }
         #landing-page::before { content:''; position:fixed; inset:0; pointer-events:none; background:rgba(0,0,0,.10); }
         #landing-page::after { content:none; }
@@ -112,7 +112,7 @@
 
         /* --- DASHBOARD UI --- */
 
-        /* v2.22.17 — optional compact sidebar, based on the narrow navigation reference. */
+        /* v2.22.18 — optional compact sidebar, based on the narrow navigation reference. */
         body[data-compact-sidebar="true"] { --sidebar-width: 184px; }
         body[data-compact-sidebar="true"] #sidebar { padding: 15px 10px 12px; }
         body[data-compact-sidebar="true"] #sidebar .logo-area { margin-bottom: 10px; padding: 0 2px; }
@@ -173,7 +173,7 @@
         #sidebar .c823-footer-icon { width: 32px; height: 32px; display: block; object-fit: contain; border: none; outline: none; background: transparent; }
 
 
-        /* v2.22.17 — paired footer shortcuts, usable in normal and compact sidebars. */
+        /* v2.22.18 — paired footer shortcuts, usable in normal and compact sidebars. */
         #sidebar .sidebar-external-links { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
         #sidebar .classroom-footer-link { color:#c9c9c9; text-decoration:none; }
         #sidebar .classroom-footer-link:hover { color:#00b9ff; }
@@ -185,7 +185,7 @@
         .nav-item:hover { background: var(--accent-light); color: var(--text); }
         .nav-item.active { background: var(--accent); color: white; }
         .nav-item svg { width: 20px; height: 20px; flex: 0 0 20px; display: block; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none; }
-        /* v2.22.17: solid filled sidebar navigation icons */
+        /* v2.22.18: solid filled sidebar navigation icons */
         #sidebar .nav-item svg.sidebar-solid-icon { fill: currentColor; stroke: none; stroke-width: 0; }
         .badge { position: absolute; right: 12px; background: var(--accent2); padding: 2px 8px; border-radius: 20px; font-size: 10px; color: white; font-weight: 800; }
 
@@ -266,7 +266,7 @@
         .profile-action:hover { transform:translateY(-2px); border-color:var(--accent); }
         .profile-divider { height:1px;background:var(--border);margin:28px 0; }
 
-        /* v2.22.17 — public profile Favorites */
+        /* v2.22.18 — public profile Favorites */
         .profile-favorites-card { margin-top:20px; padding:22px; border:1px solid var(--border); background:var(--surface); border-radius:16px; }
         .profile-favorites-heading { display:flex; justify-content:space-between; gap:12px; align-items:baseline; margin-bottom:17px; }
         .profile-favorites-heading h2 { margin:0; font-size:18px; }
@@ -313,7 +313,7 @@
         #picture-save-feedback { min-height:22px; font-size:13px; color:var(--text-muted); margin-top:10px; }
 
 
-        /* v2.22.17 — compressed file upload (KV-backed; tiny images kept separate from account data). */
+        /* v2.22.18 — compressed file upload (KV-backed; tiny images kept separate from account data). */
         .custom-pfp-drop{display:grid;place-items:center;gap:7px;padding:22px 16px;margin:12px 0;border:2px dashed var(--line-strong);border-radius:12px;background:var(--panel);color:var(--text);text-align:center;cursor:pointer;transition:border-color .18s,background .18s}
         .custom-pfp-drop:hover,.custom-pfp-drop.dragging,.custom-pfp-drop:focus-visible{border-color:var(--accent);background:var(--panel-2);outline:none}
         .custom-pfp-drop svg{width:26px;height:26px;stroke:currentColor}
@@ -323,7 +323,7 @@
         .custom-pfp-size{color:var(--text-muted);font-size:12px}
         .custom-pfp-divider{display:flex;align-items:center;gap:12px;margin:12px 0;color:var(--text-muted);font-size:12px}
         .custom-pfp-divider:before,.custom-pfp-divider:after{content:'';height:1px;background:var(--line);flex:1}
-        /* v2.22.17 — Profile picture groups: custom first, built-in avatars collapsed. */
+        /* v2.22.18 — Profile picture groups: custom first, built-in avatars collapsed. */
         .picture-builtins-dropdown { margin-top:18px; border:1px solid var(--border); border-radius:12px; overflow:hidden; background:var(--surface, var(--bg-side)); }
         .picture-builtins-toggle { display:flex; align-items:center; gap:12px; flex-wrap:wrap; cursor:pointer; list-style:none; padding:15px 17px; color:var(--text); transition:background .18s; }
         .picture-builtins-toggle::-webkit-details-marker { display:none; }
@@ -413,7 +413,7 @@
         .social-card img { width:54px; height:54px; object-fit:cover; flex-shrink:0; background:var(--surface); }
         .social-card-name { font-size:13px; font-weight:700; margin:0 8px 0 12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
 
-        /* v2.22.17: banned/deleted accounts retain removable friend entries, never a profile link. */
+        /* v2.22.18: banned/deleted accounts retain removable friend entries, never a profile link. */
         .social-deleted-profile {display:flex;align-items:center;flex:1;min-width:0;pointer-events:none;color:var(--text-muted);}
         .social-deleted-profile img {filter:grayscale(1);opacity:.55;}
         .social-deleted-text {display:flex;flex-direction:column;gap:2px;min-width:0;margin-left:12px;}
@@ -829,7 +829,7 @@
         .account-userid-row button:disabled { opacity:.45; cursor:default; }
         .account-userid-hint, #account-userid-feedback { color:#aaa; font-size:12px; margin:7px 0 0; }
 
-/* v2.22.17 — Messaging */
+/* v2.22.18 — Messaging */
 #messages-view [hidden], #side-messages .message-nav-count[hidden], #profile-message-action[hidden] { display:none !important; }
 #side-messages { position:relative; }
 .message-nav-count { margin-left:auto; min-width:19px; padding:2px 6px; border-radius:30px; background:#393939; color:#fff; font-size:11px; font-weight:700; text-align:center; }
@@ -874,7 +874,7 @@
 .messages-back { border:0; background:#343434; color:white; border-radius:7px; padding:6px 10px; cursor:pointer; }
 
 
-/* v2.22.17 — Friends / Requests */
+/* v2.22.18 — Friends / Requests */
 .requests-count {display:inline-flex;min-width:19px;height:19px;padding:0 5px;align-items:center;justify-content:center;border-radius:9px;background:#383838;color:#fff;font-size:11px;margin-left:5px;}
 .requests-count[hidden] {display:none!important;}
 .social-request-card {height:auto;min-height:78px;padding-right:12px;gap:12px;}
@@ -893,7 +893,7 @@
 #friends-view:has(.social-request-card) .social-grid {grid-template-columns:repeat(auto-fill,minmax(min(100%,470px),470px));}
 @media(max-width:540px){.social-request-card{flex-wrap:wrap;padding:8px;}.social-request-actions{width:100%;justify-content:flex-end}.social-request-card .social-profile-link{width:100%;}}
 
-/* v2.22.17 — Not found page */
+/* v2.22.18 — Not found page */
 #not-found-view .error-layout { min-height:calc(100vh - 190px); display:flex; align-items:center; justify-content:center; text-align:center; padding:64px 16px; }
 #not-found-view .error-content {max-width:520px; width:100%; }
 #not-found-view .error-kicker {color:#9b9b9b; font-weight:700; letter-spacing:.18em; font-size:12px; text-transform:uppercase; margin-bottom:16px;}
@@ -905,7 +905,7 @@
 #not-found-view .error-home-link:focus-visible {outline:2px solid white;outline-offset:3px;}
 
 
-/* v2.22.17 — Game details: image-safe, responsive editorial layout. */
+/* v2.22.18 — Game details: image-safe, responsive editorial layout. */
 #game-view { width:100%; }
 #game-view .game-detail { width:min(1120px,100%); margin:0 auto; min-width:0; }
 #game-view .game-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin:4px 0 21px; color:#999; font-size:13px; }
@@ -962,7 +962,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 @media(prefers-reduced-motion:reduce){#game-detail-content .game-play-button{transition:none;}}
 
 
-        /* Home section layout editor - v2.22.17 */
+        /* Home section layout editor - v2.22.18 */
         .layout-editor{margin-top:30px;padding-top:24px;border-top:1px solid var(--border,#333)}
         .layout-editor-header h3{margin:0 0 7px;font-size:18px}
         .layout-editor-header p{margin:0 0 17px;color:var(--text-muted,#aaa);font-size:13px;line-height:1.5}
@@ -980,7 +980,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
         @media(max-width:560px){.layout-editor-row{padding:10px;gap:8px}.layout-editor-move button{padding:5px 8px}}
 
 
-/* v2.22.17 — Game dates and dual launch choices */
+/* v2.22.18 — Game dates and dual launch choices */
 .game-date-setting{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0 3px;border-top:1px solid #333;margin-top:24px}
 .game-date-setting strong{font-size:15px;color:#f4f4f4}
 .game-date-setting p{margin:6px 0 0;font-size:12px;line-height:1.55;color:#aaa;max-width:480px}
@@ -991,7 +991,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 @media(max-width:390px){#game-detail-content .game-launch-actions{grid-template-columns:1fr}}
 
 
-/* v2.22.17 — international game date controls */
+/* v2.22.18 — international game date controls */
 .game-date-format-setting{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0 20px;border-bottom:1px solid #333}
 .game-date-format-setting label{display:flex;flex-direction:column;gap:6px;min-width:0}
 .game-date-format-setting strong{color:#f4f4f4;font-size:15px}
@@ -999,10 +999,10 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 .game-date-format-setting select{width:min(310px,100%);min-width:190px;margin:0;cursor:pointer;background:#222;color:#f4f4f4;border:1px solid #474747}
 @media(max-width:640px){.game-date-format-setting{align-items:stretch;flex-direction:column;gap:12px}.game-date-format-setting select{width:100%}}
 
-/* Powerhouse v2.22.17 — Blog */
+/* Powerhouse v2.22.18 — Blog */
 .blog-shell{max-width:1050px;margin:auto}.blog-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}.blog-heading h1{font-size:clamp(1.7rem,3vw,2.2rem);margin:0}.blog-heading p{color:#999;margin:6px 0 0}.blog-toolbar{display:flex;gap:10px;flex-wrap:wrap}.blog-action{background:#292929;color:#fff;border:1px solid #444;border-radius:9px;padding:10px 15px;cursor:pointer;font:inherit}.blog-action:hover{background:#383838}.blog-action.primary{background:#ededed;color:#161616;border-color:#ededed;font-weight:700}.blog-action.primary:hover{background:#cfcfcf}.blog-action.danger{color:#ffb9b9;border-color:#724444}.blog-card-list{display:grid;gap:13px}.blog-feed-card{display:block;text-align:left;width:100%;border:1px solid #363636;background:#202020;color:inherit;border-radius:14px;padding:22px;cursor:pointer;transition:border-color .15s,transform .15s}.blog-feed-card:hover{border-color:#888;transform:translateY(-2px)}.blog-feed-card h2{font-size:1.25rem;margin:8px 0}.blog-feed-card p{color:#adadad;margin:6px 0 0;line-height:1.55;overflow-wrap:anywhere}.blog-meta{color:#949494;font-size:.8rem}.blog-tag{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#dedede;background:#363636;border:1px solid #4a4a4a;border-radius:5px;padding:4px 7px;display:inline-block}.blog-panel-box{background:#1f1f1f;border:1px solid #353535;padding:clamp(18px,3vw,32px);border-radius:15px}.blog-article-title{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:15px 0}.blog-article-body{line-height:1.8;overflow-wrap:anywhere;font-size:1rem;white-space:normal}.blog-article-body p{margin:0 0 1em}.blog-article-body h1,.blog-article-body h2,.blog-article-body h3{margin:1.5em 0 .5em}.blog-article-body a{color:#ddd;text-decoration:underline}.blog-article-body img{max-width:100%;height:auto}.blog-article-body pre{white-space:pre-wrap;background:#111;padding:12px;border-radius:8px}.blog-article-body blockquote{border-left:3px solid #888;margin:12px 0;padding-left:16px;color:#bbb}.blog-form{display:grid;gap:16px}.blog-form label{display:grid;gap:7px;font-size:.9rem;font-weight:600}.blog-form input,.blog-form textarea,.blog-form select{background:#111;color:#fff;border:1px solid #454545;border-radius:8px;padding:12px;font:inherit;width:100%;box-sizing:border-box}.blog-form textarea{min-height:220px;resize:vertical}.blog-form :is(input,textarea,select):focus{outline:2px solid #aaa;outline-offset:1px}.blog-manage-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid #383838}.blog-manage-row>div:first-child{min-width:0;overflow-wrap:anywhere}.blog-empty{padding:50px 20px;text-align:center;color:#999;border:1px dashed #444;border-radius:12px}.blog-feedback{font-size:.9rem;color:#ccc;min-height:1.2em}.blog-feedback.error{color:#ff9e9e}.blog-hidden{display:none!important}@media(max-width:660px){.blog-manage-row{align-items:flex-start;flex-direction:column}.blog-feed-card{padding:17px}}
 
-/* Guest trial | v2.22.17 */
+/* Guest trial | v2.22.18 */
         .guest-expired-choice { margin-top:18px; padding:18px; background:#242424; border:1px solid #555; border-radius:10px; }
         .guest-expired-choice[hidden] { display:none!important; }
         .guest-expired-choice h3 { margin:0 0 6px; color:#fff; font-size:16px; }
@@ -1019,7 +1019,7 @@ body[data-theme="light"] #game-detail-content .game-og-badge { background-image:
 .guest-settings-info p{color:#aaa;line-height:1.6}.guest-settings-info button{max-width:275px;margin-top:22px}
 .guest-trial-nav{margin-top:12px;font-size:11px;color:#a7a7a7;line-height:1.6;max-width:220px}
 
-/* v2.22.17 — always-visible category navigation, aligned with category heading. */
+/* v2.22.18 — always-visible category navigation, aligned with category heading. */
 #all-games-categories .category-block{position:relative;min-width:0}
 #all-games-categories .category-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;min-height:42px;padding-right:0;margin-bottom:12px}
 #all-games-categories .category-heading-actions{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center;justify-content:flex-end;gap:9px;flex:0 0 auto;margin-left:auto;position:relative;z-index:5}
@@ -1031,7 +1031,7 @@ body[data-theme="light"] #all-games-categories .category-carousel-control{backgr
 body[data-theme="light"] #all-games-categories .category-carousel-control:hover:not(:disabled){background:#e7eef4!important}
 @media(max-width:600px){#all-games-categories .category-carousel-control{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important}#all-games-categories .category-heading-actions{gap:5px}}
 
-/* v2.22.17 — category library and personalized recommendations */
+/* v2.22.18 — category library and personalized recommendations */
 .browse-all-games{margin-left:auto;color:#eee;text-decoration:none;font-size:13px;font-weight:650;background:#303030;border:1px solid #444;border-radius:8px;padding:9px 13px;white-space:nowrap;transition:background .16s}
 .browse-all-games:hover{background:#414141;color:#fff}
 .recommendation-description{color:#999;font-size:13px;margin:0 0 17px}
@@ -1068,7 +1068,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 #all-games-view .category-carousel-track .game-card{display:block;width:100%;min-width:0}
 #all-games-view .category-carousel-track .game-thumb{display:block;width:100%;height:auto;max-width:100%;box-sizing:border-box}
 #all-games-view .category-carousel-track .game-title-row{min-width:0;overflow-wrap:break-word}
-/* v2.22.17: visible, accessible carousel arrows in the category header */
+/* v2.22.18: visible, accessible carousel arrows in the category header */
 #all-games-view .category-heading-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
 #all-games-view .category-carousel-control{
     position:static;transform:none;flex:0 0 38px;
@@ -1091,7 +1091,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
     #all-games-view .category-heading-actions{gap:6px}
 }
 
-/* v2.22.17 - game collection pages and landing preference */
+/* v2.22.18 - game collection pages and landing preference */
 .shelf-heading-link{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .shelf-heading-link:hover,.shelf-heading-link:focus-visible{color:var(--text-muted,#bbbbbb)}
 .shelf-heading-link span{font-size:14px;opacity:.6}
@@ -1105,7 +1105,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 .landing-destination-setting .landing-setting-note{font-size:12px;max-width:530px;color:#999}
 .landing-destination-setting .switch{flex-shrink:0}
 
-        /* v2.22.17 — per-user Home presentation and card proportions. */
+        /* v2.22.18 — per-user Home presentation and card proportions. */
         body[data-hide-home-profile="true"] #home-view > .hero { display:none !important; }
         body[data-game-card-size="square"] .game-thumb,
         body[data-game-card-size="square"] .search-game-item > img { aspect-ratio:1 / 1; }
@@ -1122,7 +1122,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
         .home-presentation-row .settings-input { width:min(230px,45%);margin:0;flex-shrink:0; }
         @media(max-width:520px){.home-presentation-row{align-items:flex-start;flex-direction:column;gap:12px}.home-presentation-row .settings-input{width:100%}}
 
-/* v2.22.17 — Mulish typography and text-only sidebar navigation accents. */
+/* v2.22.18 — Mulish typography and text-only sidebar navigation accents. */
 #sidebar .nav-item,
 #sidebar .nav-item.active,
 #sidebar .nav-item:hover,
@@ -1140,7 +1140,7 @@ body[data-game-card-size="compact"] #all-games-view{--all-games-card-width:220px
 #sidebar .nav-item:focus-visible { outline:2px solid currentColor;outline-offset:1px; }
 
 
-/* Powerhouse v2.22.17 — comprehensive light theme restoration.
+/* Powerhouse v2.22.18 — comprehensive light theme restoration.
    Overrides legacy dark-only styles without changing the dark palette. */
 body[data-theme="light"] #sidebar,
 body[data-theme="light"] #user-dropdown {background:#fff;color:var(--text);}
@@ -1244,7 +1244,7 @@ body[data-theme="light"] .game-info-pill.new-game-pill {background:#263746!impor
 body[data-theme="light"] :is(.auth-guest-button,.guest-expired-choice,.guest-settings-info button) {color:var(--text);}
 
 
-/* v2.22.17 — light-mode foreground contrast, respecting dark action buttons. */
+/* v2.22.18 — light-mode foreground contrast, respecting dark action buttons. */
 body[data-theme="light"] { --light-text:#1c2631; --light-muted:#576574; --light-stroke:#cad3dd; }
 /* Global readable text where older sections hard-coded a dark-theme color. */
 body[data-theme="light"] :is(.view-section,.view-section h1,.view-section h2,.view-section h3,
@@ -1306,7 +1306,7 @@ body[data-theme="light"] .blog-feedback,
 body[data-theme="light"] .blog-article-body blockquote {color:#526476;}
 
 
-/* v2.22.17 — reliable All Games arrows, outside of heading layout. */
+/* v2.22.18 — reliable All Games arrows, outside of heading layout. */
 #all-games-view #all-games-categories .category-block {position:relative!important;isolation:isolate;min-width:0;padding-top:2px;}
 #all-games-view #all-games-categories .category-heading {padding-right:160px!important;min-height:44px;box-sizing:border-box;}
 #all-games-view #all-games-categories .category-heading h2 {overflow-wrap:anywhere;}
@@ -1338,7 +1338,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
 }
 
 
-/* v2.22.17 — keep category arrows directly beside each category title. */
+/* v2.22.18 — keep category arrows directly beside each category title. */
 #all-games-view #all-games-categories .category-heading {
     display:flex!important;
     align-items:center!important;
@@ -1376,7 +1376,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
     #all-games-view #all-games-categories .category-heading-count {display:none!important;}
 }
 
-/* v2.22.17 — paginate the All Games category cards in full, clickable chunks. */
+/* v2.22.18 — paginate the All Games category cards in full, clickable chunks. */
 #all-games-view, #all-games-categories, #all-games-categories .category-block,
 #all-games-categories .category-carousel {min-width:0;max-width:100%;box-sizing:border-box;}
 #all-games-categories .category-carousel-track {
@@ -1385,7 +1385,7 @@ body[data-theme="light"] #all-games-view #all-games-categories button.category-c
 }
 #all-games-categories .category-carousel-track > .game-card-wrap[hidden] {display:none!important;}
 
-/* v2.22.17 — All Games: multi-row responsive grids and category / unblocked filters. */
+/* v2.22.18 — All Games: multi-row responsive grids and category / unblocked filters. */
 #all-games-view .all-games-filter-bar {
     display:flex;flex-wrap:wrap;align-items:end;gap:12px 16px;
     margin:0 0 30px;padding:17px 18px;background:var(--panel, #252525);
@@ -1451,7 +1451,7 @@ body[data-theme="light"] #all-games-view .all-games-filter-result{color:#576574}
 body[data-theme="light"] #search-suggest{box-shadow:0 18px 40px rgba(20,30,45,.16)}
 
 
-/* v2.22.17 — Home new-games carousel navigation */
+/* v2.22.18 — Home new-games carousel navigation */
 .home-featured:has(.featured-carousel-controls){padding-bottom:70px}
 .featured-carousel-controls{position:absolute;bottom:16px;right:24px;left:24px;z-index:2;display:flex;align-items:center;justify-content:flex-end;gap:11px;color:#fff}
 .featured-carousel-arrow{width:36px;height:36px;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.26);border-radius:10px;background:rgba(255,255,255,.12);color:#fff;font-size:29px;line-height:1;cursor:pointer}
@@ -2015,7 +2015,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
 #profile-view .profile-render{width:100%;height:100%;object-fit:cover;display:block}
 #profile-view .profile-head-details{min-width:0;padding-bottom:4px}
 #profile-view .profile-username{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 8px!important;font-size:clamp(24px,2.6vw,32px)!important;font-weight:700!important;letter-spacing:-.025em;line-height:1.15;color:var(--text)!important;overflow-wrap:anywhere}
-/* v2.22.17 — old usernames tooltip in the profile header */
+/* v2.22.18 — old usernames tooltip in the profile header */
 #profile-view .profile-name-history{position:relative;display:inline-flex;align-items:center;flex:0 0 auto;font-size:14px;font-weight:400;line-height:1;overflow:visible}
 #profile-view .profile-name-history-trigger{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:5px;border:1px solid var(--line);border-radius:50%;background:var(--panel-2);color:var(--text-muted);cursor:help;transition:color .15s,border-color .15s,background .15s}
 #profile-view .profile-name-history-trigger:hover,#profile-view .profile-name-history-trigger:focus-visible{color:var(--text);border-color:var(--accent);background:var(--panel);outline-offset:2px}
@@ -2078,7 +2078,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
     #home-view .hero-avatar-container{width:40px!important;height:40px!important}
 }
 
-/* v2.22.17 — admin account merger */
+/* v2.22.18 — admin account merger */
 #adminPaneMerge .merge-note{color:var(--text-muted);line-height:1.55;max-width:780px;margin:0 0 20px}
 #adminPaneMerge .merge-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
 #adminPaneMerge .merge-field{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600;color:var(--text)}
@@ -2094,7 +2094,7 @@ body[data-theme="light"] .ag-toggle[aria-pressed="true"]{color:#1a7f4b;backgroun
 @media(max-width:600px){#adminPaneMerge .merge-form-grid{grid-template-columns:1fr}}
 </style>
 <style id="ph-moderation-styles">
-/* v2.22.17 — moderation dialog uses Powerhouse design tokens, in both themes. */
+/* v2.22.18 — moderation dialog uses Powerhouse design tokens, in both themes. */
 #ph-moderation-overlay{position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);overflow-y:auto}
 #ph-moderation-overlay[hidden],#ph-moderation-dialog [hidden]{display:none!important}
 body.ph-moderation-locked{overflow:hidden!important}
@@ -2155,7 +2155,7 @@ body.ph-moderation-locked{overflow:hidden!important}
     })();
     </script>
 <style id="powerhouse-design-v2-22-6">
-/* Powerhouse 2.22.17 — storefront layout with original Powerhouse color palette */
+/* Powerhouse 2.22.18 — storefront layout with original Powerhouse color palette */
 :root{
  --brand:#5b8cff;--brand-soft:rgba(91,140,255,.14);
  --accent:#262933;--accent2:#30333e;--accent-light:rgba(255,255,255,.055);
@@ -2309,7 +2309,7 @@ body[data-theme="light"] .ph-featured-heading a{color:#365fcb}
 
 </style>
 <style id="powerhouse-sitewide-unified-v2-22-8">
-/* Powerhouse 2.22.17 — unified storefront UI across all routes */
+/* Powerhouse 2.22.18 — unified storefront UI across all routes */
 :root{--ph-nav:#0b0c0e;--ph-canvas:#0f1013;--ph-card:#16171b;--ph-card-alt:#1d1f25;--ph-line:#2b2d35;--ph-control:#121318;--ph-hover:#262a35;--ph-quiet:#9a9ea8;--ph-primary:#5b8cff;--ph-primary-text:#fff;--ph-radius:4px;--ph-shadow:0 7px 24px rgba(0,0,0,.2)}
 body[data-theme="light"]{--ph-nav:#f4f5f7;--ph-canvas:#f6f7f9;--ph-card:#fff;--ph-card-alt:#f0f2f5;--ph-line:#dee2e9;--ph-control:#fff;--ph-hover:#e7eaf0;--ph-quiet:#5b6475;--ph-primary:#3563e9;--ph-primary-text:#fff;--ph-shadow:0 6px 22px rgba(25,33,55,.07)}
 /* Foundation: consistent page widths, type, separators */
@@ -2456,7 +2456,7 @@ body[data-theme=light] .landing-page .auth-promo{background:var(--ph-card-alt)!i
 @media(prefers-reduced-motion:reduce){.game-card,.nav-item,.ph-store-nav-link{transition:none!important}}
 </style>
 <style id="powerhouse-storefront-all-pages-v2-22-11">
-/* Powerhouse v2.22.17: Steam-inspired page architecture, original Powerhouse palette.
+/* Powerhouse v2.22.18: Steam-inspired page architecture, original Powerhouse palette.
    Uniform navigation, dense storefront typography, merchandise-first games and
    consistent content rail across all routes. No fictitious Steam features. */
 :root{--steam-content:1160px;--steam-ui:#17191e;--steam-plate:#1c2026;--steam-plate2:#22272e;--steam-stroke:#30343b;--steam-ink:#f3f4f6;--steam-muted:#a1a6b0}
@@ -2576,7 +2576,7 @@ body[data-theme="light"]{--steam-ui:#f3f4f7;--steam-plate:#fff;--steam-plate2:#e
 @media(prefers-reduced-motion:reduce){#main-wrapper :is(.game-card,.category-carousel-card){transition:none!important}}
 </style>
 <style id="powerhouse-steam-profile-v2-22-12">
-/* Profile v2.22.17 — Steam-inspired hierarchy, Powerhouse-specific features. */
+/* Profile v2.22.18 — Steam-inspired hierarchy, Powerhouse-specific features. */
 #profile-view{max-width:1160px!important;gap:0!important;margin-inline:auto}
 #profile-view .ph-page-context{margin-bottom:13px!important}
 #profile-view .profile-page-card{background:#17191e!important;border:1px solid var(--steam-stroke,var(--border))!important;border-radius:12px!important;overflow:hidden!important;margin:0 0 18px!important;box-shadow:none!important}
@@ -2657,7 +2657,7 @@ body[data-theme="light"] #profile-view .profile-tagline{color:#656f7c}
 @media(max-width:410px){#search-view .search-user-results{grid-template-columns:1fr}#search-view .search-game-item{grid-template-columns:88px minmax(0,1fr) 12px;gap:8px}#search-view .search-game-item>img{width:88px!important;height:69px!important}#search-view .search-page-controls button{padding:0 10px}}
 </style>
 <style id="powerhouse-steam-library-settings-v22214">
-/* Powerhouse v2.22.17 — Steam-style library and account preferences.
+/* Powerhouse v2.22.18 — Steam-style library and account preferences.
    This scoped layer does not affect games, settings interactions, or other pages. */
 #all-games-view, #settings-view{max-width:1330px!important;margin-inline:auto!important}
 #all-games-view .all-games-heading,#settings-view>.page-header{padding:0 0 18px!important;margin:0 0 22px!important;border-bottom:1px solid var(--border)!important;background:none!important;border-radius:0!important}
@@ -2715,7 +2715,7 @@ body[data-theme="light"] #profile-view .profile-tagline{color:#656f7c}
 </style>
 <style id="ph-library-game-v22215">
 
-/* v2.22.17 — game pages styled like a desktop games-library detail view. */
+/* v2.22.18 — game pages styled like a desktop games-library detail view. */
 #game-view .game-detail{width:min(1240px,100%)}
 #game-detail-content{display:block;min-width:0}
 #game-detail-content .gp-library{display:flex;flex-direction:column;gap:0;min-width:0}
@@ -2758,7 +2758,7 @@ body[data-theme="light"] #game-detail-content .gp-library-toolbar .gp-btn.primar
 </style>
 
 <style id="powerhouse-steam-auth-v2-22-16">
-/* v2.22.17: Steam-inspired sign-in layout; uses Powerhouse branding and tokens. */
+/* v2.22.18: Steam-inspired sign-in layout; uses Powerhouse branding and tokens. */
 #landing-page{
   background:var(--bg-main)!important;
   color:var(--text)!important;
@@ -2900,7 +2900,7 @@ body[data-theme="light"] #landing-page .auth-release{color:#8a94a2!important}
 @media(max-width:420px){#landing-page .auth-container{padding:30px 20px 48px!important}#landing-page .auth-promo{padding:22px 20px!important}}
 </style>
 <style id="powerhouse-responsive-v2-22-17">
-/* Powerhouse v2.22.17 — responsive containment and layout pass.
+/* Powerhouse v2.22.18 — responsive containment and layout pass.
    Use intrinsic sizing instead of clipping entire pages; scroll only truly tabular data. */
 :root { --ph-fluid-gap:clamp(10px,1.4vw,22px); }
 *,*::before,*::after { box-sizing:border-box; }
@@ -2998,6 +2998,57 @@ body { max-width:100%; overflow-x:clip; }
   #search-view .search-game-item > img { width:76px!important;height:60px!important; }
   #landing-page .auth-container { padding:18px!important; }
 }
+</style>
+
+<style id="powerhouse-all-games-repair-v22218">
+/* All Games: one reliable grid, independent of legacy carousel and homepage styles. */
+#all-games-view{width:100%;max-width:1330px;margin-inline:auto;min-width:0;overflow:visible}
+#all-games-view .ph-library-layout{display:grid!important;grid-template-columns:minmax(190px,225px) minmax(0,1fr)!important;align-items:start;gap:20px!important;min-width:0;max-width:100%}
+#all-games-view .ph-library-filters{width:100%;min-width:0;max-width:100%;overflow:visible;padding:14px!important;top:12px}
+#all-games-view .ph-library-results{min-width:0;max-width:100%;overflow:visible}
+#all-games-view .all-games-heading{min-width:0}
+#all-games-view .all-games-filter-bar{display:block!important;min-width:0;max-width:100%;margin:0!important;padding:0!important}
+#all-games-view .all-games-filter-bar .ag-row{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:9px!important}
+#all-games-view .ag-row > *{min-width:0;max-width:100%;box-sizing:border-box}
+#all-games-view .ag-search,#all-games-view .ag-sort,#all-games-view .ag-search input,#all-games-view .ag-sort select{width:100%!important;min-width:0!important;max-width:100%!important}
+#all-games-view #all-games-chips{max-width:100%;overflow-y:auto;overflow-x:hidden}
+#all-games-view #all-games-categories{display:block;max-width:100%;min-width:0}
+#all-games-view #all-games-categories .category-block{display:block!important;width:100%;min-width:0;max-width:100%;margin:0 0 28px!important;overflow:visible}
+#all-games-view #all-games-categories .category-heading{position:static!important;display:flex!important;flex-wrap:wrap;align-items:center;gap:8px 12px!important;min-width:0!important;max-width:100%!important;height:auto!important;padding:0 0 10px!important;margin:0 0 12px!important}
+#all-games-view #all-games-categories .category-heading h2{flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+#all-games-view #all-games-categories .category-heading-count{margin:0!important;flex:0 0 auto;display:inline!important}
+#all-games-view #all-games-categories .category-heading .ag-view-all{margin-left:auto;flex:0 0 auto;white-space:nowrap}
+#all-games-view #all-games-categories .all-games-full-grid{
+ display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,175px),1fr))!important;
+ gap:15px!important;align-items:stretch!important;align-content:start;
+ width:100%!important;min-width:0!important;max-width:100%!important;
+ overflow:visible!important;height:auto!important;max-height:none!important;
+ padding:0!important;margin:0!important;
+}
+#all-games-view #all-games-categories .all-games-full-grid > .game-card-wrap{
+ display:block!important;position:relative;min-width:0!important;min-height:0;width:100%!important;
+ max-width:100%!important;height:auto;flex:none!important;margin:0!important;
+}
+#all-games-view #all-games-categories .all-games-full-grid .game-card{
+ display:flex!important;flex-direction:column!important;min-width:0!important;width:100%!important;
+ max-width:100%!important;height:100%;overflow:hidden;border-radius:10px!important;
+}
+#all-games-view #all-games-categories .all-games-full-grid .game-thumb{
+ display:block!important;width:100%!important;max-width:100%!important;height:auto!important;
+ aspect-ratio:16/10;object-fit:cover!important;flex:none;border-radius:9px 9px 0 0!important;
+}
+#all-games-view #all-games-categories .all-games-full-grid .game-title-row{width:100%;min-width:0;overflow:hidden}
+#all-games-view #all-games-categories .all-games-full-grid .game-title-row p{
+ min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important;overflow-wrap:normal!important;
+}
+#all-games-view #all-games-categories .all-games-full-grid .game-card-meta{margin-top:auto}
+#all-games-view .ag-load-error{display:flex;flex-direction:column;align-items:flex-start;gap:13px;padding:24px;border:1px solid var(--border);background:var(--surface);border-radius:11px}
+#all-games-view .ag-load-error p{margin:0;color:var(--text-muted)}
+#all-games-view .ag-retry{border:1px solid var(--brand);background:var(--brand);color:white;padding:10px 15px;border-radius:8px;cursor:pointer}
+#all-games-view .ag-retry:hover{filter:brightness(1.12)}
+@media(max-width:860px){#all-games-view .ph-library-layout{display:block!important}#all-games-view .ph-library-filters{position:static!important;margin-bottom:18px!important}#all-games-view #all-games-chips{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;max-height:none!important}#all-games-view #all-games-chips .category-chip{width:auto!important}}
+@media(max-width:520px){#all-games-view #all-games-categories .all-games-full-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}#all-games-view .category-heading .ag-view-all{font-size:11px!important}#all-games-view .ph-library-filters{padding:12px!important}}
+@media(max-width:340px){#all-games-view #all-games-categories .all-games-full-grid{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
@@ -3150,7 +3201,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         catch(e){input.select();document.getElementById('support-feedback').textContent='Select and copy the link above.';}
     }
 
-    // ── Account merger v2.22.17 ────────────────────────────────────────────────
+    // ── Account merger v2.22.18 ────────────────────────────────────────────────
     let _adminMergePreview=null;
     function adminMergeReset(){
         _adminMergePreview=null;
@@ -4079,7 +4130,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
     // ── DEBOUNCE ─────────────────────────────────────────────────────────────
 
     </script>
-<!-- AUTH PAGE | Powerhouse website v2.22.17 -->
+<!-- AUTH PAGE | Powerhouse website v2.22.18 -->
 <div id="landing-page">
 <div class="auth-shell">
 <section aria-label="Join Powerhouse" class="auth-promo">
@@ -4130,7 +4181,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
 </form>
 <p class="auth-bottom">Already have an account? <button class="auth-switch-link" onclick="switchAuthMode('login')" type="button">Sign in</button></p>
 </div>
-<span class="auth-release">POWERHOUSE v2.22.17</span>
+<span class="auth-release">POWERHOUSE v2.22.18</span>
 </section>
 </div>
 </div>
@@ -4176,7 +4227,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
 <i aria-hidden="true" class="classroom-globe-icon" data-lucide="globe"></i>
 </a>
 </div>
-<div aria-label="Powerhouse version" class="sidebar-release">POWERHOUSE <span>v2.22.17</span></div>
+<div aria-label="Powerhouse version" class="sidebar-release">POWERHOUSE <span>v2.22.18</span></div>
 </div>
 </aside>
 <main id="main-wrapper">
@@ -4718,7 +4769,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
 <button aria-controls="sidebar" aria-expanded="false" class="tab-btn" id="tab-menu" onclick="setNavOpen(!document.body.classList.contains('nav-open'))" type="button"><i aria-hidden="true" data-lucide="menu"></i>Menu</button>
 </nav>
 <script>
-        // v2.22.17: local-file-friendly navigation. A browser cannot push /home
+        // v2.22.18: local-file-friendly navigation. A browser cannot push /home
         // onto a file:/// URL, so local pages use #/home instead. Hosted Workers
         // still use the original clean URLs without any behavior changes.
         const POWERHOUSE_LOCAL_FILE = location.protocol === 'file:';
@@ -4786,7 +4837,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
         }
         const API_BASE = 'https://powerhouse-api.c823.workers.dev';
         const PFP_BASE = 'https://raw.githubusercontent.com/C823/powerhouse/main/profileicons/';
-        // v2.22.17: one transparent avatar template, with a consistent color per account.
+        // v2.22.18: one transparent avatar template, with a consistent color per account.
         // Upload profileicons/default_template.png (transparent foreground) to the repository.
         const DEFAULT_PFP = PFP_BASE + 'default_template.png';
         const DEFAULT_AVATAR_COLORS = [
@@ -4838,7 +4889,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             try { return localStorage.getItem(key); } catch (error) { return null; }
         }
         let user = { token: safeStorageGet('ph_token'), username: safeStorageGet('ph_username'), pfp: safeStorageGet('ph_pfp') };
-        // v2.22.17 — Mandatory, site-wide ban / warning dialog.
+        // v2.22.18 — Mandatory, site-wide ban / warning dialog.
         let moderationRequestInFlight = false;
         let moderationLastStatus = null;
         let moderationLastToken = null;
@@ -5707,7 +5758,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             return name ? `${part}, ${name}` : part;
         }
 
-        // ── Home: New on Powerhouse carousel (v2.22.17).
+        // ── Home: New on Powerhouse carousel (v2.22.18).
         // Only games explicitly marked new: true appear while new games exist.
         // Reuses the existing game launch and details handlers.
         let homeFeaturedGames = [];
@@ -6023,7 +6074,7 @@ function adminSetBanner(){return staffLegacySaveBanner();}
             if (!window.powerhouseGamesPending) {
                 window.powerhouseGamesPending = fetch('https://raw.githubusercontent.com/C823/Powerhouse/main/games.txt',{cache:'no-store'})
                     .then(r=>{if(!r.ok)throw Error('Game catalog unavailable');return r.json();})
-                    .then(games=>{if(!Array.isArray(games))throw Error('Invalid game catalog');window.allGames=games;pruneRemovedGames();renderGames();return games;})
+                    .then(games=>{if(!Array.isArray(games))throw Error('Invalid game catalog');window.allGames=games;try{pruneRemovedGames();renderGames();}catch(error){console.warn('Home shelf rendering failed; catalog remains available:',error);}return games;})
                     .finally(()=>{window.powerhouseGamesPending=null;});
             }
             return window.powerhouseGamesPending;
@@ -6821,7 +6872,7 @@ button,a{font:inherit}
                 .map(x=>x.game);
         }
         let allGamesRequest = 0;
-        // v2.22.17 — complete category grids with lightweight client-side filters.
+        // v2.22.18 — complete category grids with lightweight client-side filters.
         let allGamesCategoryFilter = '';
         let allGamesUnblockedFilter = 'all';
         let allGamesTextFilter = '';
@@ -6980,7 +7031,22 @@ button,a{font:inherit}
                     host.append(section);
                 }
             } catch (error) {
-                if (seq === allGamesRequest) host.textContent = 'Could not load the game library. Please try again.';
+                if (seq !== allGamesRequest) return;
+                console.error('All Games catalog:', error);
+                const errorPanel = document.createElement('div');
+                errorPanel.className = 'ag-empty ag-load-error';
+                const explanation = document.createElement('p');
+                explanation.textContent = 'The game catalog could not be loaded. Check your connection and try again.';
+                const retry = document.createElement('button');
+                retry.type = 'button'; retry.className = 'ag-retry'; retry.textContent = 'Retry loading games';
+                retry.addEventListener('click', () => {
+                    window.powerhouseGamesPending = null;
+                    if (!Array.isArray(window.allGames)) host.textContent = 'Loading games…';
+                    renderAllGamesPage();
+                });
+                errorPanel.append(explanation, retry);
+                host.replaceChildren(errorPanel);
+                if (summary) summary.textContent = 'Unable to display the catalog';
             }
         }
         function fullCollectionEntries(entries) {
@@ -7466,7 +7532,7 @@ button,a{font:inherit}
         }
 
 
-        // v2.22.17 - KV-backed direct messages (existing /social/* API)
+        // v2.22.18 - KV-backed direct messages (existing /social/* API)
         let messageConversations = [];
         let activeMessagePeer = '';
         let messagesLoadSequence = 0;
@@ -7594,7 +7660,7 @@ button,a{font:inherit}
         });
 
 
-        // Blog v2.22.17 — uses the original /blog/* KV-backed API.
+        // Blog v2.22.18 — uses the original /blog/* KV-backed API.
         let blogPosts=[], blogAdminPosts=[], blogCanManage=false, blogEditingId=null, blogRequest=0;
         const blogEscape = value => String(value??'').replace(/[&<>"']/g, x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
         const blogDate = value => {const d=new Date(value);return Number.isNaN(d.getTime())?'':d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});};
@@ -7756,7 +7822,7 @@ button,a{font:inherit}
                 }
             }
         }
-        // v2.22.17: Public favorites come from the profile API; never read the viewer's
+        // v2.22.18: Public favorites come from the profile API; never read the viewer's
         // local Favorites when displaying another account's profile.
         let profileFavoritesSequence = 0;
         // Profile banner mirrors whatever picture the avatar ends up showing (including fallbacks).
@@ -8017,7 +8083,7 @@ button,a{font:inherit}
         if (POWERHOUSE_LOCAL_FILE) window.addEventListener('hashchange', routeFromURL);
 
 
-        // v2.22.17 — The root loader reads this account-scoped local preference.
+        // v2.22.18 — The root loader reads this account-scoped local preference.
         function gamesLandingPreferenceKey(name=user.username) {
             return 'powerhouse:defaultGamesLanding:'+(name||'guest').toLowerCase();
         }
@@ -8047,7 +8113,7 @@ button,a{font:inherit}
                 accountSavedData={...(accountSavedData||{}),settings:{...(accountSavedData?.settings||{}),defaultGamesLanding:enabled}};
             }catch(error){console.warn('Default landing preference saved locally; KV sync failed:',error);}
         }
-        // v2.22.17 — Per-user Home section order and visibility.
+        // v2.22.18 — Per-user Home section order and visibility.
         const HOME_LAYOUT_DEFAULT = ['recent','favorites','games','all'];
         const HOME_LAYOUT_LABELS = {favorites:'Favorites',recent:'Recently Played',games:'Recommended',all:'All Games'};
         let homeLayout = {order:[...HOME_LAYOUT_DEFAULT], visible:{favorites:true,recent:true,games:true,all:false}, hideProfile:false, cardSize:'wide', compactSidebar:true, sidebarChoice:false};
