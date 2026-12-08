@@ -951,6 +951,16 @@
     "verified": true,
     "OG": false,
     "new": true,
-    "date_added": "12/2/2026"
-  }
+    "date_added": "12/02/2026"
+  }{
+  "title": "Salty Seas",
+  "category": "Arcade",
+  "desc": "A massive multiplayer pirate game set on one shared open ocean. Crew up with friends, fire broadsides, board enemy ships, and haul cargo between ports.",
+  "thumb": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplayminigames.net%2Fcontent%2Fgameimagecontent%2Fhtml5_salty-seas_3cca0144668b4767840844d8da61d096.jpg&f=1&nofb=1&ipt=59d8f2096b993e46d0f5fc84c5fb913556c2c99a5ee62b0f879e4b4f8a4848eb&ipo=images",
+  "link": "https://saltyseas.io/",
+  "verified": true,
+  "OG": false,
+  "new": true,
+  "date_added": "12/08/2026"
+}
 ]
